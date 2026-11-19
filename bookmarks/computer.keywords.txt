@@ -5448,6 +5448,9 @@ AirCourse
 =2022-03-03T12:45:31+09:00 Computer/トピック/社会動向/企業/Kizuna AI/keywords
 キズナアイ,Kizuna AI
 
+=2026-11-19T09:01:30+09:00 Computer/トピック/社会動向/企業/KNiT/keywords
+GeXeL
+
 =2026-09-22T11:47:11+09:00 Computer/トピック/社会動向/企業/Knorr-Bremse/keywords
 クノールブレムゼ,Knorr-Bremse
 
@@ -6808,6 +6811,10 @@ NTT-WE,NTTワールドエンジニアリングマリン
 =2026-08-04T07:48:34+09:00 Computer/トピック/社会動向/企業/NTT/NTTドコモ/ドコモSMTBネット銀行/keywords
 住信SBIネット銀,ドコモSMTBネット銀行
 
+=2026-11-19T09:04:37+09:00 Computer/トピック/社会動向/企業/NTT/NTTドコモ/ドコモ・バイクシェア/keywords
+ドコモバイクシェア,ドコモ・バイクシェア
+NOLL
+
 =2017-04-18T07:25:05+09:00 Computer/トピック/社会動向/企業/NTT/NTTレゾナント/keywords
 Oshi-el,オシエル
 
@@ -7833,10 +7840,11 @@ RemoteMeeting
 =2024-05-29T03:33:08+09:00 Computer/トピック/社会動向/企業/Runpath/keywords
 Undefined Survivors
 
-=2024-09-26T10:46:46+09:00 Computer/トピック/社会動向/企業/Runway/keywords
+=2026-11-19T09:01:30+09:00 Computer/トピック/社会動向/企業/Runway/keywords
 ランウェイ,Runway
 Gen-2
 Gen3,Gen-3
+Aleph
 
 =2025-01-30T13:00:23+09:00 Computer/トピック/社会動向/企業/S8 Plus/keywords
 S8 Payment
@@ -7855,7 +7863,7 @@ Orcha,オルカ
 Informatica,インフォマティカ
 Informatica Intelligent Cloud Services
 
-=2021-09-02T15:28:53+09:00 Computer/トピック/社会動向/企業/Salesforce/keywords
+=2026-11-19T09:01:30+09:00 Computer/トピック/社会動向/企業/Salesforce/keywords
 Salesforce,セールスフォース
 Salesforce Einstein,Einstein
 Salesforceコマースクラウド
@@ -7869,6 +7877,7 @@ Skills Graph
 Quip
 Dreamforce
 AppExchange
+Agentforce
 
 =2023-12-05T17:04:37+09:00 Computer/トピック/社会動向/企業/SAMANSA/keywords
 サマンサ,SAMANSA
@@ -9509,6 +9518,9 @@ YOUIBOT,YOUIBOT Robotics
 
 =2021-10-28T14:37:33+09:00 Computer/トピック/社会動向/企業/Yper/keywords
 オキッパ,OKIPPA
+
+=2026-11-19T09:01:30+09:00 Computer/トピック/社会動向/企業/Yubico/keywords
+YubiKey
 
 =2022-05-04T17:50:27+09:00 Computer/トピック/社会動向/企業/Yuga Labs/keywords
 BAYC
@@ -12030,7 +12042,8 @@ Schecon
 RURA
 CocoDesk
 
-=2025-07-15T11:47:30+09:00 Computer/トピック/社会動向/企業/タカラトミー/keywords
+=2026-11-19T09:03:22+09:00 Computer/トピック/社会動向/企業/タカラトミー/keywords
+TAKARATOMY,タカラトミー
 オムニボット
 Rizmo
 embot
@@ -13735,8 +13748,9 @@ Juno
 =2019-11-14T15:03:47+09:00 Computer/トピック/社会動向/企業/ユーザックシステム/keywords
 Autoブラウザ名人
 
-=2017-04-11T10:30:55+09:00 Computer/トピック/社会動向/企業/ユーザベース/keywords
+=2026-11-19T09:01:30+09:00 Computer/トピック/社会動向/企業/ユーザベース/keywords
 SPEEDA
+NewsPicks
 
 =2020-12-03T13:15:31+09:00 Computer/トピック/社会動向/企業/ユーハイム/keywords
 THEO
@@ -14153,6 +14167,9 @@ HiL
 
 =2022-03-24T13:11:10+09:00 Computer/トピック/社会動向/企業/ワールド・モード・ホールディングス/keywords
 WMH,ワールド・モード・ホールディングス
+
+=2026-11-19T09:01:30+09:00 Computer/トピック/社会動向/企業/ワールドＸ/keywords
+KAIROS
 
 =2017-09-11T09:24:04+09:00 Computer/トピック/社会動向/企業/ヴァル研究所/keywords
 RODEM
@@ -15513,6 +15530,9 @@ VTeacher
 
 =2021-12-30T12:05:23+09:00 Computer/トピック/社会動向/企業/鈴茂器工/keywords
 日本システムプロジェクト
+
+=2026-11-19T09:02:37+09:00 Computer/トピック/社会動向/企業/銀座ルノアール/keywords
+ルノアール,銀座ルノアール
 
 =2023-07-13T14:43:17+09:00 Computer/トピック/社会動向/企業/銀座堂/keywords
 ワンド
