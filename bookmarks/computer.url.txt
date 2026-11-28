@@ -40021,6 +40021,9 @@ URL=https://x.com/cheenanet/status/2103172338359685349
 =2026-10-03T15:47:52+09:00 Computer/トピック/セキュリティ/Xユーザーのchidakiyoさん- 「相当ヤバそうなフィッシングが流行ってるっぽい。 認証情報を入力する画面がsite .google .comなのでパスワードマネージャもすり抜けるっぽい。 単純にドメインみて「ヨシ！」ってすると死ぬ
 URL=https://x.com/chidakiyo/status/2106275022981755071
 
+=2026-11-25T23:48:01+09:00 Computer/トピック/セキュリティ/XユーザーのChubbyさん- 「If this rumors are true, it would explain why OpenAI and Anthropic are holding back their latest mode
+URL=https://x.com/kimmonismus/status/2125602411540566221
+
 =2024-07-26T00:16:30+09:00 Computer/トピック/セキュリティ/XユーザーのCiffeliaさん- 「Cookieを作ったLou Montulli氏は、3rd Party Cookieによるトラッキングは想定外だったと2013年のブログで振り返っている &gt; Around 1996 ad tracking v
 URL=https://x.com/ciffelia/status/1816492729846956108
 
@@ -42264,6 +42267,9 @@ URL=https://x.com/HiromitsuTakagi/status/2120458271203225877
 
 =2025-01-28T20:47:42+09:00 Computer/トピック/セキュリティ/XユーザーのHiromitsu Takagiさん- 「公平性欠如が法に触れないニッポンの個人情報保護法が出来損ないなんですよねえ。 「社会的な公正・公平性やユーザーの心情への十分な配慮 といった、法に触れない部分については、レビューで指摘を受けたとし
 URL=https://x.com/HiromitsuTakagi/status/1884206716503625836
+
+=2026-11-26T12:55:58+09:00 Computer/トピック/セキュリティ/XユーザーのHiromitsu Takagiさん- 「公式サイトの発表文だと、メールアドレス（のハッシュ値）が単独で漏れたかのように見えてしまう。
+URL=https://x.com/HiromitsuTakagi/status/2125800706678599915
 
 =2026-07-12T21:59:44+09:00 Computer/トピック/セキュリティ/XユーザーのHiromitsu Takagiさん- 「公的部門がそうではないので無理ですね。むしろそれで争ったら、個情法はデータに限るものではないという判例が出てしまって、取り返しがつかなくなる。」 - X
 URL=https://x.com/HiromitsuTakagi/status/2076290414009885080
@@ -48024,6 +48030,9 @@ URL=https://x.com/bakera/status/2110548828445380900
 
 =2026-11-11T13:37:11+09:00 Computer/トピック/セキュリティ/Xユーザーの水無月ばけらさん- 「「楽天 脆弱性通報窓口」で検索すると https---t.co-u9H5W5ehAG に誘導されて、長い蘊蓄を読まされた後、最後には都道府県警のサイバー犯罪相談窓口を案内されますね……。
 URL=https://x.com/bakera/status/2120375261594374513
+
+=2026-11-25T10:49:55+09:00 Computer/トピック/セキュリティ/Xユーザーの水無月ばけらさん- 「「識別子だけでは……」という話、漏洩した識別子を悪用されると特定ユーザー向けに出し分けたコンテンツを閲覧される可能性があるのではないか、という点がずっと気になっています (特定ユーザー向けのコンテンツと
+URL=https://x.com/bakera/status/2125406598625685933
 
 =2026-11-12T10:17:51+09:00 Computer/トピック/セキュリティ/Xユーザーの水無月ばけらさん- 「この「たまにある」ハズレを引いたものだけがXで晒されて、その結果として外から見ると酷い制度に見えたりするのでは。
 URL=https://x.com/bakera/status/2120687483621097634
@@ -60931,6 +60940,9 @@ URL=https://twitter.com/y_kohata_/status/1534852948052017152
 =2026-03-27T13:51:09+09:00 Computer/トピック/セキュリティ/コヒシティジャパン、「エンタープライズAIレジリエンス」で企業データを安全に活用 - ZDNET Japan
 URL=https://japan.zdnet.com/article/35245552/
 
+=2026-11-25T06:55:02+09:00 Computer/トピック/セキュリティ/コピペでSSHしていた初心者が、仕組みから学び直してみる #初心者 - Qiita
+URL=https://qiita.com/Yuzuki-ki/items/b23e578d820d411bcb92
+
 =2022-06-07T15:35:21+09:00 Computer/トピック/セキュリティ/コピペ禁止、秘密の質問…「最悪なログイン画面」はなぜ撲滅できない？ ｜ビジネス+IT
 URL=https://www.sbbit.jp/article/cont1/88220
 
@@ -64623,6 +64635,9 @@ URL=https://forbesjapan.com/articles/detail/39055
 
 =2020-12-23T08:08:01+09:00 Computer/トピック/セキュリティ/ニューノーマルに向かう2021年、サイバーセキュリティに求められるものとは - ZDNet Japan
 URL=https://japan.zdnet.com/article/35164040/
+
+=2026-11-26T15:25:37+09:00 Computer/トピック/セキュリティ/ニューバランスで情報漏洩、最大約374万件の顧客に影響-プレイド「KARTE」への不正アクセスによるサイバー攻撃で-情報漏洩のニュース-セキュリティ対策Lab
+URL=https://rocket-boys.co.jp/security-measures-lab/new_balance_karte_374man_data_breach_20261126/
 
 =2023-08-18T09:55:00+09:00 Computer/トピック/セキュリティ/ニューヨーク、市所有端末でのTikTok使用を禁止 - CNET Japan
 URL=https://japan.cnet.com/article/35207952/
@@ -78132,6 +78147,9 @@ URL=https://gigazine.net/news/20231201-meta-overpriced-ad-free-subscriptions/
 
 =2016-05-06T09:00:00+09:00 Computer/トピック/セキュリティ/広告を見ただけで感染する？新種のランサムウェアの被害が甚大すぎる
 URL=http://togetter.com/li/909110
+
+=2026-11-27T08:28:51+09:00 Computer/トピック/セキュリティ/広告タップでiPhone乗っ取り、暗号資産やパスワード窃取の恐れ、日本も標的に 悪質広告「MoldyRoost」の全貌と、今すぐ取るべきiOS対策｜ビジネス+IT
+URL=https://www.sbbit.jp/article/cont1/188838
 
 =2021-12-07T11:41:00+09:00 Computer/トピック/セキュリティ/広告ブロック拡張機能「uBlock Origin」にユーザーのパスワードが盗まれるCSSインジェクション脆弱性が存在 - GIGAZINE
 URL=https://gigazine.net/news/20211207-ublock-exploiting-with-css/
@@ -126631,6 +126649,9 @@ URL=https://techable.jp/archives/212753
 =2024-07-07T00:00:00+09:00 Computer/トピック/ツール/クラウド/米Apricot Technologies、AIクラウドで訪問看護師のウェルビーイングを向上 _ Techable(テッカブル)
 URL=https://techable.jp/archives/237759
 
+=2026-11-27T07:07:11+09:00 Computer/トピック/ツール/クラウド/米FCC、スペースXの宇宙AIデータセンター衛星100万基を初認可 太陽光で動く「スターマインド」、2040年までに全基配備へ｜Seizo Trend
+URL=https://www.sbbit.jp/article/st/188820
+
 =2018-10-29T19:20:28+09:00 Computer/トピック/ツール/クラウド/米IBM、レッドハット買収　3.8兆円、クラウド事業強化 共同通信 - This kiji is
 URL=https://this.kiji.is/429427242180346977?c=0
 
@@ -138085,6 +138106,9 @@ URL=https://gigazine.net/news/20231225-chatgpt-model-delivered-email-personal-in
 =2024-10-30T09:00:00+09:00 Computer/トピック/ツール/ソフトウェアシステム/ソフトウェアツール/ChatGPT/「論理的思考」を持ったOpenAI o1、何がすごいのか？　ChatGPTの進化を知る - ITmedia ビジネスオンライン
 URL=https://www.itmedia.co.jp/business/articles/2410/30/news075.html
 
+=2026-11-27T06:54:18+09:00 Computer/トピック/ツール/ソフトウェアシステム/ソフトウェアツール/ChatGPT/「財源がない」が特定の政策にのみ向かう非対称--選択的財源幻想の行動経済学 - システム設計視点の行動経済学 (69) #ChatGPT - Qiita
+URL=https://qiita.com/maskot1977/items/30959d6ac44a2e3a0184
+
 =2024-01-25T14:15:41+09:00 Computer/トピック/ツール/ソフトウェアシステム/ソフトウェアツール/ChatGPT/「部長より　チャットＡＩ　頼る部下」…旧サラリーマン川柳の優秀作にも生成ＡＩの波 - 読売新聞
 URL=https://www.yomiuri.co.jp/economy/20240125-OYT1T50047/
 
@@ -143374,6 +143398,9 @@ URL=https://x.com/_daichikonno/status/1804469560860664041
 =2026-02-12T19:40:44+09:00 Computer/トピック/ツール/ソフトウェアシステム/ソフトウェアツール/Claude/XユーザーのFUJI - Presentation designerさん- 「同じスライドデザインプロンプトを使ったときに、生成AIツールごとにどんな差が出るか気になったので実験。
 URL=https://x.com/yoshifujidesign/status/2021897253552845287
 
+=2026-11-25T23:13:09+09:00 Computer/トピック/ツール/ソフトウェアシステム/ソフトウェアツール/Claude/XユーザーのGerard Sans - Axiom さん- 「 AI labs are trying to import vibe-coder culture into mathematics. In software the patt
+URL=https://x.com/gerardsans/status/2125593635936694588
+
 =2026-11-11T11:17:00+09:00 Computer/トピック/ツール/ソフトウェアシステム/ソフトウェアツール/Claude/XユーザーのHaruhiko Okumuraさん- 「Fable 5.2にいろいろリサーチを頼んでるんだけど、オープンアクセス論文でもAIをブロックしているのがあって、本文どころかAbstractも読めないらしい」 - X
 URL=https://x.com/h_okumura/status/2120339982078673017
 
@@ -143896,6 +143923,9 @@ URL=https://x.com/tmcosmos_org/status/2065564725359051118
 =2026-11-24T14:51:52+09:00 Computer/トピック/ツール/ソフトウェアシステム/ソフトウェアツール/Claude/Xユーザーの梶谷健人 - KAJIさん- 「Anthropicの数学者がAIとリーマン予想を証明した件について、そのインパクトが実感できるポスト。
 URL=https://x.com/kajikent/status/2125105095721566566
 
+=2026-11-26T10:23:36+09:00 Computer/トピック/ツール/ソフトウェアシステム/ソフトウェアツール/Claude/Xユーザーの梶谷健人 - KAJIさん- 「リーマン予想証明の1700万行のLeanのコードをビジュアルアート化したやつものすごくかっけえ 中核的なコードが脊椎のように連なり、その他のコードが神経のように接続し合っている。
+URL=https://x.com/kajikent/status/2125762361638498577
+
 =2025-08-25T08:38:12+09:00 Computer/トピック/ツール/ソフトウェアシステム/ソフトウェアツール/Claude/Xユーザーの梶谷健人 - POSTSさん- 「GPT-5、Gemini、Claude、Qwenなど8つの主要モデルを「アベンジャーズ」のようにチームとして編成した「Avengers-Pro」がGPT-5単体よりも「安く、高性能」を実現。
 URL=https://x.com/kajikent/status/1959762194385813903
 
@@ -143949,6 +143979,9 @@ URL=https://twitter.com/TicTacYah/status/1783747677064495343
 
 =2026-11-21T03:48:13+09:00 Computer/トピック/ツール/ソフトウェアシステム/ソフトウェアツール/Claude/Xユーザーの結城浩 - Hiroshi Yukiさん- 「Anthropicの数学者Levent Alpgeが「Claudeと一緒にリーマン予想を証明したと信じている（I believe I have, working with Cla
 URL=https://x.com/hyuki/status/2123850921885192624
+
+=2026-11-26T11:15:08+09:00 Computer/トピック/ツール/ソフトウェアシステム/ソフトウェアツール/Claude/Xユーザーの解答略さん- 「実際、リーマン予想解決から5日で、形式証明のコードが1700万行から50万行(7.6万行？)に短縮されたらしい ソースコードの短縮や可読性の向上はソフトウェア界隈の伝統芸で、コードゴルフ-リファクタリング-難
+URL=https://x.com/kaitou_ryaku/status/2125775331726598320
 
 =2024-04-19T07:57:39+09:00 Computer/トピック/ツール/ソフトウェアシステム/ソフトウェアツール/Claude/Xユーザーの限界助教-ChatGPT-Claudeで論文作成と科研費申請さん- 「ChatGPTが「delve」のような単語を多用する理由は、OpenAIがRLHF（強化学習によるヒューマンフィードバック）のアノテーション作業の多くをナイジェリアの労
 URL=https://twitter.com/genkAIjokyo/status/1781094771001581759
@@ -144126,6 +144159,9 @@ URL=https://www.watch.impress.co.jp/docs/news/2059154.html
 
 =2025-06-25T10:25:00+09:00 Computer/トピック/ツール/ソフトウェアシステム/ソフトウェアツール/Claude/「書籍のAI学習利用はフェアユース」と判決--Claude開発元を訴えた裁判、クリエイターに打撃 - CNET Japan
 URL=https://japan.cnet.com/article/35234695/
+
+=2026-11-25T08:00:17+09:00 Computer/トピック/ツール/ソフトウェアシステム/ソフトウェアツール/Claude/「正しい」と機械は言うが、人間には理解しきれない……リーマン予想が問い直す数学の意味とAI活用のジレンマ 数学者とClaudeの共同作業で生まれた1700万行のコード、機械の判定と人間の理解の距離 - JBpress (ジェイビープレス
+URL=https://jbpress.ismedia.jp/articles/-/98195
 
 =2026-04-30T07:00:00+09:00 Computer/トピック/ツール/ソフトウェアシステム/ソフトウェアツール/Claude/「私がClaudeを解約した理由」をエンジニアが力説、トークン問題・品質低下・サポート不備など - GIGAZINE
 URL=https://gigazine.net/news/20260430-why-cancelled-claude/
@@ -150601,6 +150637,9 @@ URL=https://x.com/EARL_med_tw/status/2112022928162496587
 =2026-10-17T17:51:31+09:00 Computer/トピック/ツール/ソフトウェアシステム/ローコード/XユーザーのGathin (Ø,G)さん- 「Vibe coded my parents' TV this afternoon! It was showing a sponsored ad before you could even g
 URL=https://x.com/gathint/status/2111379569030939102
 
+=2026-11-25T23:13:09+09:00 Computer/トピック/ツール/ソフトウェアシステム/ローコード/XユーザーのGerard Sans - Axiom さん- 「 AI labs are trying to import vibe-coder culture into mathematics. In software the patt
+URL=https://x.com/gerardsans/status/2125593635936694588
+
 =2026-06-11T12:30:00+09:00 Computer/トピック/ツール/ソフトウェアシステム/ローコード/XユーザーのHaruki Yano - Haruma-Kさん- 「Linuxの生みの親Linus Torvaldsが「コードの99%はAI 製」という言葉に怒る理由、という記事 https---t.co-M7yGXhVOhc ・Linu
 URL=https://x.com/harumak_11/status/2064913011920478520
 
@@ -150816,6 +150855,9 @@ URL=https://x.com/kajikent/status/2042935729051898028
 
 =2026-10-23T11:19:04+09:00 Computer/トピック/ツール/ソフトウェアシステム/ローコード/Xユーザーの福島良典 - LayerXさん- 「AI時代のサイバーセキュリティとAIによる継続的防御」 - X
 URL=https://x.com/fukkyy/status/2113455132214239639
+
+=2026-11-26T11:15:08+09:00 Computer/トピック/ツール/ソフトウェアシステム/ローコード/Xユーザーの解答略さん- 「実際、リーマン予想解決から5日で、形式証明のコードが1700万行から50万行(7.6万行？)に短縮されたらしい ソースコードの短縮や可読性の向上はソフトウェア界隈の伝統芸で、コードゴルフ-リファクタリング-難
+URL=https://x.com/kaitou_ryaku/status/2125775331726598320
 
 =2026-11-01T11:45:12+09:00 Computer/トピック/ツール/ソフトウェアシステム/ローコード/Xユーザーの走れうしー@FlareSpotアプリ開発さん- 「皆さん、ごめんなさい。 地図アプリをSNSに進化させすぎてしまいました 日本各地の地図で、知らない誰かが会話していたり、お花を育てていたりします 目的地がなくても、つい開き
 URL=https://x.com/hashireushi55/status/2116723202307301738
@@ -151596,6 +151638,9 @@ URL=https://www.dnp.co.jp/news/detail/20176484_1587.html
 
 =2026-05-15T09:45:59+09:00 Computer/トピック/ツール/ソフトウェアシステム/ローコード/大林組、ノーコードで建設現場の安全管理をDX--チャット報告からの脱却で「情報の透明性」を向上 - ZDNET Japan
 URL=https://japan.zdnet.com/article/35247551/
+
+=2026-11-26T06:54:09+09:00 Computer/トピック/ツール/ソフトウェアシステム/ローコード/定理証明支援系 Lean で、Web アプリケーションの認可を網羅的に検証する #AI - Qiita
+URL=https://qiita.com/keleveni/items/ad2aae81f1dd45960bf0
 
 =2026-06-05T19:40:00+09:00 Computer/トピック/ツール/ソフトウェアシステム/ローコード/家庭用PCでも数秒でサーバを“落とせる”、HTTP-2の脆弱性をCodexが発見　さくらインターネットも対策 - ITmedia NEWS
 URL=https://www.itmedia.co.jp/news/articles/2606/05/news119.html
@@ -161310,6 +161355,9 @@ URL=https://www.itmedia.co.jp/business/articles/2211/29/news192.html
 
 =2024-03-20T11:38:06+09:00 Computer/トピック/ツール/ソフトウェア言語/Go言語/各言語の非同期処理の仕組みまとめ #非同期処理 - Qiita
 URL=https://qiita.com/autotaker1984/items/ef0de573a1835dbd7bdc
+
+=2026-11-26T06:54:09+09:00 Computer/トピック/ツール/ソフトウェア言語/Go言語/定理証明支援系 Lean で、Web アプリケーションの認可を網羅的に検証する #AI - Qiita
+URL=https://qiita.com/keleveni/items/ad2aae81f1dd45960bf0
 
 =2019-06-22T08:00:00+09:00 Computer/トピック/ツール/ソフトウェア言語/Go言語/年収10万ドル以上の開発職は豊富--2018年に給料が高かった言語トップは「Go」 - ZDNet Japan
 URL=https://japan.zdnet.com/article/35138853/
@@ -173785,11 +173833,17 @@ URL=https://x.com/Koukyosyumei/status/2112707818029482377
 =2026-11-22T20:05:42+09:00 Computer/トピック/ツール/ソフトウェア言語/Lean/Xユーザーのyhkondoさん- 「数学方面で、Lean が話題だが、これって形式意味論やCCGにも有用だろうなと思って検索したら、近年、そういう論文もかなり出ているようだ（NL2Leanとか）。
 URL=https://x.com/yhkondo/status/2124459302652125289
 
+=2026-11-26T10:23:36+09:00 Computer/トピック/ツール/ソフトウェア言語/Lean/Xユーザーの梶谷健人 - KAJIさん- 「リーマン予想証明の1700万行のLeanのコードをビジュアルアート化したやつものすごくかっけえ 中核的なコードが脊椎のように連なり、その他のコードが神経のように接続し合っている。
+URL=https://x.com/kajikent/status/2125762361638498577
+
 =2026-11-23T10:31:08+09:00 Computer/トピック/ツール/ソフトウェア言語/Lean/Xユーザーの竹内薫（サイエンス作家）さん- 「数学の問題も人間の数学者がAIと一緒に解いてLeanで検証する時代。 でも先日、ある出版賞で編集者と雑談してたら、AIで書いたと言って持ち込まれた科学者の原稿が編集会議で大議論になり、ボツに
 URL=https://x.com/7takeuchi7/status/2124677094810779953
 
 =2026-09-15T09:46:57+09:00 Computer/トピック/ツール/ソフトウェア言語/Lean/『Lean で証明できた』は何を保証するのか？ - Lean の無矛盾性と信頼の根拠 - #数学 - Qiita
 URL=https://qiita.com/kyamaz/items/7b38e5977dc97747d2d9
+
+=2026-11-26T06:54:09+09:00 Computer/トピック/ツール/ソフトウェア言語/Lean/定理証明支援系 Lean で、Web アプリケーションの認可を網羅的に検証する #AI - Qiita
+URL=https://qiita.com/keleveni/items/ad2aae81f1dd45960bf0
 
 =2021-07-27T05:54:33+09:00 Computer/トピック/ツール/ソフトウェア言語/LISP/10行LISP評価器の実装例（各言語まとめ） - Qiita
 URL=https://qiita.com/ytaki0801/items/fc785de02eb45cde94fa
@@ -214890,6 +214944,9 @@ URL=https://www.msn.com/ja-jp/entertainment/celebrity/%E5%8C%97%E5%B7%9D%E6%82%A
 
 =2026-02-05T06:44:08+09:00 Computer/トピック/ビッグデータ/SNS/参政党に関するX投稿、参院選から半減　カギ握る「第三者」の存在 - 毎日新聞
 URL=https://mainichi.jp/articles/20260204/k00/00m/010/326000c
+
+=2026-11-28T05:58:03+09:00 Computer/トピック/ビッグデータ/SNS/参政党はグーグルに１億円超を支出…２０２５年参院選、新興政党中心に多額の「ＳＮＳ広告費」 - 読売新聞
+URL=https://www.yomiuri.co.jp/politics/20261127-GYT1T00343/
 
 =2025-07-15T16:21:27+09:00 Computer/トピック/ビッグデータ/SNS/参政党を支えたのはロシア製ボットによる反政府プロパガンダ｜山本一郎（やまもといちろう）
 URL=https://note.com/kirik/n/n2e5c696d250f
@@ -256072,6 +256129,9 @@ URL=https://gigazine.net/news/20231225-chatgpt-model-delivered-email-personal-in
 =2024-10-30T09:00:00+09:00 Computer/トピック/機械学習/機械学習応用/Bot・対話システム/ChatGPT/「論理的思考」を持ったOpenAI o1、何がすごいのか？　ChatGPTの進化を知る - ITmedia ビジネスオンライン
 URL=https://www.itmedia.co.jp/business/articles/2410/30/news075.html
 
+=2026-11-27T06:54:18+09:00 Computer/トピック/機械学習/機械学習応用/Bot・対話システム/ChatGPT/「財源がない」が特定の政策にのみ向かう非対称--選択的財源幻想の行動経済学 - システム設計視点の行動経済学 (69) #ChatGPT - Qiita
+URL=https://qiita.com/maskot1977/items/30959d6ac44a2e3a0184
+
 =2024-01-25T14:15:41+09:00 Computer/トピック/機械学習/機械学習応用/Bot・対話システム/ChatGPT/「部長より　チャットＡＩ　頼る部下」…旧サラリーマン川柳の優秀作にも生成ＡＩの波 - 読売新聞
 URL=https://www.yomiuri.co.jp/economy/20240125-OYT1T50047/
 
@@ -266235,6 +266295,9 @@ URL=https://newswitch.jp/p/46619
 
 =2017-02-04T08:58:59+09:00 Computer/トピック/機械学習/機械学習応用/Bot・対話システム/「家族はいるの？」に対する、Google人工知能の優秀な回答 - ITmedia Mobile
 URL=http://www.itmedia.co.jp/mobile/articles/1702/04/news001.html
+
+=2026-11-27T07:06:24+09:00 Computer/トピック/機械学習/機械学習応用/Bot・対話システム/「対話ロボット」が精神疾患ある人の社会復帰をサポート、「やりとり」で気持ち・考え整理…京都の研究所開発 - ヨミドクター(読売新聞)
+URL=https://www.yomiuri.co.jp/yomidr/article/20261127-GYT1T00119/
 
 =2025-01-28T07:00:00+09:00 Computer/トピック/機械学習/機械学習応用/Bot・対話システム/「心の知能指数」に強み--Palona AI、セールスエージェントを一般提供 - ZDNET Japan
 URL=https://japan.zdnet.com/article/35228653/
@@ -327604,6 +327667,9 @@ URL=https://twitter.com/Kyukimasa/status/1462231075405500423
 =2023-07-24T11:40:22+09:00 Computer/トピック/機械学習/機械学習応用/その他の応用/診断・採点/ゆきまさかずよしさんはTwitterを使っています- 「交渉において心を読む能力を向上させるAIエージェントを開発https---t.co-xk6AdrcpaH 人の感情が個人の選好に基づいた状況評価の結果により表出されるという評価理論に基づいて設計
 URL=https://twitter.com/Kyukimasa/status/1683306097531322368
 
+=2026-11-28T18:40:42+09:00 Computer/トピック/機械学習/機械学習応用/その他の応用/診断・採点/ゆでてもガリガリと硬いサトイモを検出、2つの近赤外光で - ナショナル ジオグラフィック日本版サイト
+URL=https://natgeo.nikkeibp.co.jp/atcl/news/26/111800629/
+
 =2022-01-04T00:00:00+09:00 Computer/トピック/機械学習/機械学習応用/その他の応用/診断・採点/わずかな血液から将来の生活習慣病リスクまで評価。血液健康スコア化サービス「My Nightingale」 Techable(テッカブル)
 URL=https://techable.jp/archives/170042
 
@@ -350104,6 +350170,9 @@ URL=https://www.watch.impress.co.jp/docs/news/2125812.html
 =2018-10-06T00:00:00+09:00 Computer/トピック/機械学習/機械学習応用/ロボット/「寝たきりでも分身ロボットで働けるカフェ」が示す協働の未来　NTT東日本×オリィ研究所講演会レポート ロボスタ
 URL=https://robotstart.info/2018/10/06/ntt-ory.html
 
+=2026-11-27T07:06:24+09:00 Computer/トピック/機械学習/機械学習応用/ロボット/「対話ロボット」が精神疾患ある人の社会復帰をサポート、「やりとり」で気持ち・考え整理…京都の研究所開発 - ヨミドクター(読売新聞)
+URL=https://www.yomiuri.co.jp/yomidr/article/20261127-GYT1T00119/
+
 =2022-09-29T11:48:32+09:00 Computer/トピック/機械学習/機械学習応用/ロボット/「小さなロボットが肺炎と闘う！」マウスの肺から肺炎を取り除くことに成功｜ニューズウィーク日本版 オフィシャルサイト
 URL=https://www.newsweekjapan.jp/stories/world/2022/09/post-99730.php
 
@@ -359715,6 +359784,9 @@ URL=https://japan.cnet.com/article/35189455/
 
 =2022-07-11T18:07:29+09:00 Computer/トピック/機械学習/機械学習応用/ロボット/壊れたプール自動清掃ロボットにRaspberry Pi Picoを搭載して復活させてみた - fabcross
 URL=https://fabcross.jp/news/2022/20220711_raspberrypi_poolrobot.html
+
+=2026-11-26T08:13:38+09:00 Computer/トピック/機械学習/機械学習応用/ロボット/壊れても直せない「修理難民」が急増…世界シェア8割を誇る中国のヒト型ロボットの実態（藤 和彦） - マネー現代 - 講談社
+URL=https://gendai.media/articles/-/173301
 
 =2026-10-23T07:30:00+09:00 Computer/トピック/機械学習/機械学習応用/ロボット/声で動く協働ロボット　フィジカルAIの検証ハードルを下げるパッケージ登場：協働ロボット - MONOist
 URL=https://monoist.itmedia.co.jp/mn/articles/2610/23/news021.html
@@ -372412,6 +372484,9 @@ URL=https://www.businessinsider.jp/post-33147
 =2018-05-30T08:00:00+09:00 Computer/トピック/機械学習/機械学習応用/医療・介護/「学習をほとんど必要としない」義手が開発される - GIGAZINE
 URL=https://gigazine.net/news/20180530-prosthesis-hand-computer-model/
 
+=2026-11-27T07:06:24+09:00 Computer/トピック/機械学習/機械学習応用/医療・介護/「対話ロボット」が精神疾患ある人の社会復帰をサポート、「やりとり」で気持ち・考え整理…京都の研究所開発 - ヨミドクター(読売新聞)
+URL=https://www.yomiuri.co.jp/yomidr/article/20261127-GYT1T00119/
+
 =2022-09-29T11:48:32+09:00 Computer/トピック/機械学習/機械学習応用/医療・介護/「小さなロボットが肺炎と闘う！」マウスの肺から肺炎を取り除くことに成功｜ニューズウィーク日本版 オフィシャルサイト
 URL=https://www.newsweekjapan.jp/stories/world/2022/09/post-99730.php
 
@@ -380551,6 +380626,9 @@ URL=https://twitter.com/Kyukimasa/status/1689613155738251265
 =2023-04-06T18:21:24+09:00 Computer/トピック/機械学習/機械学習応用/味覚・嗅覚/ゆきまさかずよしさんはTwitterを使っています- 「APがあちらで働いている配膳ネコロボBellaBotを紹介しているけど https---t.co-KLgpuGGrCo なかなか重そうな麺 https---t.co-Tq1oPtSQR8」 - 
 URL=https://twitter.com/Kyukimasa/status/1643906742202531841
 
+=2026-11-28T18:40:42+09:00 Computer/トピック/機械学習/機械学習応用/味覚・嗅覚/ゆでてもガリガリと硬いサトイモを検出、2つの近赤外光で - ナショナル ジオグラフィック日本版サイト
+URL=https://natgeo.nikkeibp.co.jp/atcl/news/26/111800629/
+
 =2023-03-02T00:00:00+09:00 Computer/トピック/機械学習/機械学習応用/味覚・嗅覚/アイリスオーヤマ、狭い通路も安全に移動する配膳・運搬ロボット「Keenbot T8」を販売 Techable(テッカブル)
 URL=https://techable.jp/archives/198325
 
@@ -384588,6 +384666,9 @@ URL=https://www.fukuishimbun.co.jp/articles/-/1625980
 
 =2018-01-10T08:46:05+09:00 Computer/トピック/機械学習/機械学習応用/教育/筑波大学｜お知らせ・情報｜ニュース｜本学の教育改革について
 URL=http://www.tsukuba.ac.jp/news/n201801101926.html
+
+=2026-11-25T09:30:00+09:00 Computer/トピック/機械学習/機械学習応用/教育/算数・数学を「さわって」学ぶ、無料の教材サイトが登場 - こどもとIT
+URL=https://edu.watch.impress.co.jp/docs/news/2158915.html
 
 =2026-10-21T10:14:19+09:00 Computer/トピック/機械学習/機械学習応用/教育/米Faraday Futureが新型ヒューマノイド2機種を発表　299ドルの教育向けモデルも登場 _ ロボスタ - ロボット･AI情報WEBマガジン
 URL=https://robotstart.info/article/2026/10/19/382536.html
@@ -390342,6 +390423,9 @@ URL=https://x.com/xiao_signo028/status/1855897811981894140
 
 =2026-10-24T00:45:01+09:00 Computer/トピック/機械学習/機械学習応用/画像/画像処理/Xユーザーの嘯(しゃお, 𝕏iao)さん- 「ジブリのAI改変動画を流したら、色んな人に批判されたから、次はナルトのAI改変動画にしたらしい。
 URL=https://x.com/xiao_signo028/status/2113657956613140760
+
+=2026-11-27T15:12:18+09:00 Computer/トピック/機械学習/機械学習応用/画像/画像処理/Xユーザーの坂田大作さん- 「ニューヨーク・タイムズが、「Photoshop 2027（28.0）」の使用を禁止。 「どの機能がAIを使っているか判別しづらく、最小限の色調整などを行っただけでもメタデータにAI関連の記録が残る懸念がある
+URL=https://x.com/sakatadaisaku/status/2126197401706979433
 
 =2026-10-24T18:45:32+09:00 Computer/トピック/機械学習/機械学習応用/画像/画像処理/Xユーザーの堀内 光太郎＠SFP AI社員さん- 「文字情報だけでなく、HPと謳って画像まで勝手に作成して掲載しているのは、ブランド毀損のアウト案件ですね これに肯定的な人間はもはや人間ではないかもしれない」 - X
 URL=https://x.com/kotaro_sfp/status/2113929880027238843
@@ -401242,6 +401326,9 @@ URL=https://twitter.com/Kyukimasa/status/1619495765587681281
 =2023-01-07T23:59:04+09:00 Computer/トピック/機械学習/機械学習応用/画像/画像認識/ゆきまさかずよしさんはTwitterを使っています- 「顔認識ソフトウェアを使ってプーチンの後ろにいる人物を探すと、いろんなところでプロパガンダ映像に出てる https---t.co-NpAMtHN7gP」 - Twitter
 URL=https://twitter.com/Kyukimasa/status/1611739200839376896
 
+=2026-11-28T18:40:42+09:00 Computer/トピック/機械学習/機械学習応用/画像/画像認識/ゆでてもガリガリと硬いサトイモを検出、2つの近赤外光で - ナショナル ジオグラフィック日本版サイト
+URL=https://natgeo.nikkeibp.co.jp/atcl/news/26/111800629/
+
 =2017-01-15T09:49:30+09:00 Computer/トピック/機械学習/機械学習応用/画像/画像認識/ゆるキャラを画像で検索 まだプログラマーですが何か？
 URL=http://dotnsf.blog.jp/archives/1063746389.html
 
@@ -408754,6 +408841,9 @@ URL=https://www.yomiuri.co.jp/world/20260807-GYT1T00384/
 =2025-07-12T05:57:47+09:00 Computer/トピック/機械学習/機械学習応用/自動運転・自動操縦/ドローン/ウクライナ、ロシア西部にドローン攻撃　戦闘機・ミサイル工場標的 - ロイター
 URL=https://jp.reuters.com/world/ukraine/SPJXKPXWR5KJTDZOGYGS4WOMBU-2025-07-11/
 
+=2026-11-27T07:59:12+09:00 Computer/トピック/機械学習/機械学習応用/自動運転・自動操縦/ドローン/ウクライナ、自国開発のレーザー兵器で地上４００ｍのロシア軍ドローンを撃墜 - 読売新聞
+URL=https://www.yomiuri.co.jp/world/20261127-GYT1T00221
+
 =2025-07-16T15:11:15+09:00 Computer/トピック/機械学習/機械学習応用/自動運転・自動操縦/ドローン/ウクライナ「偽装民間人」が税関職員にワイロを渡して大量の無人機をロシア国内に…プーチンが怯える「クモの巣作戦」爆殺計画 - アサ芸プラス
 URL=https://www.asagei.com/excerpt/342645
 
@@ -416137,6 +416227,9 @@ URL=https://monoist.itmedia.co.jp/mn/articles/2512/24/news020.html
 =2019-06-19T07:00:00+09:00 Computer/トピック/機械学習/機械学習応用/自動運転・自動操縦/自動車/中国自動運転パイオニア「RoadStar.ai」の終了を考える - ZDNet Japan
 URL=https://japan.zdnet.com/article/35138569/
 
+=2026-11-26T08:05:00+09:00 Computer/トピック/機械学習/機械学習応用/自動運転・自動操縦/自動車/中国製EV、無人のまま一晩で868回駐車を繰り返す…運転席をのぞき込んだ警備員もびっくり-Chosun online 朝鮮日報
+URL=https://www.chosunonline.com/site/data/html_dir/2026/11/25/2026112580171.html
+
 =2022-08-10T14:02:53+09:00 Computer/トピック/機械学習/機械学習応用/自動運転・自動操縦/自動車/中国製の自動運転車、性能は米国製並で価格は半額…AI特許は世界一-Chosun online 朝鮮日報
 URL=https://www.chosunonline.com/site/data/html_dir/2022/08/10/2022081080164.html
 
@@ -417144,6 +417237,9 @@ URL=http://qiita.com/HirofumiYashima/items/8202a40f9e184c7bb053
 
 =2022-11-09T00:00:00+09:00 Computer/トピック/機械学習/機械学習応用/自動運転・自動操縦/自動車/無人自動配送ロボットを活用した個人向け配送サービス KCCSとヤマト運輸が北海道石狩市で実証実験 - ロボスタ
 URL=https://robotstart.info/2022/11/09/kccs-mobility-yamato.html
+
+=2026-11-27T16:35:00+09:00 Computer/トピック/機械学習/機械学習応用/自動運転・自動操縦/自動車/無人自転車ロボくん、山道を爆走。しかも自動運転です - ギズモード・ジャパン
+URL=https://www.gizmodo.jp/article/autonomous-bicycle-robot_mountain-trail/
 
 =2017-07-26T12:31:14+09:00 Computer/トピック/機械学習/機械学習応用/自動運転・自動操縦/自動車/無人運転で駐車スペースまで移動して自動駐車、BoschとDaimlerがデモ公開 電気／燃料電池自動車 スマートグリッドフォーラム
 URL=http://sgforum.impress.co.jp/news/4090
@@ -437802,6 +437898,9 @@ URL=https://ledge.ai/ndl-morphoais-ocr/
 
 =2025-03-26T05:19:11+09:00 Computer/トピック/機械学習/機械学習応用/自然言語処理/文字認識・OCR/国立国会図書館のOCRライブラリが凄くよかった件(Windows向け) #Docker - Qiita
 URL=https://qiita.com/yanosen_jp/items/9d3852c29c80dbb952f2
+
+=2026-11-26T14:42:07+09:00 Computer/トピック/機械学習/機械学習応用/自然言語処理/文字認識・OCR/国立国会図書館の無料OCRが大幅進化、GPU不要で手書き文字や英文、表の読み取りにも対応 - XenoSpectrum
+URL=https://xenospectrum.com/ndlocr-lite-v2-release/
 
 =2020-06-05T00:00:00+09:00 Computer/トピック/機械学習/機械学習応用/自然言語処理/文字認識・OCR/国際映像の字幕スーパーをAIが日本語に自動変換　AIとVideo OCR技術がゴルフ中継で実績示す　テレビ朝日が受賞 - ロボスタ
 URL=https://robotstart.info/2020/06/05/tv-asahi-ai-inside.html
@@ -459646,6 +459745,9 @@ URL=https://www.oricon.co.jp/news/2437343/full/
 =2026-11-18T15:35:00+09:00 Computer/トピック/機械学習/機械学習応用/金融・財務/決済/Suicaペンギンの後継キャラクターが決定！ _ ギズモード・ジャパン
 URL=https://www.gizmodo.jp/article/2611-suica-penguin-successor/
 
+=2026-11-27T08:39:34+09:00 Computer/トピック/機械学習/機械学習応用/金融・財務/決済/Suicaペンギンの銅像撤去へ　新宿駅の名所、キャラ交代で：朝日新聞
+URL=https://www.asahi.com/articles/ASVCW2V86VCWUTIL00GM.html
+
 =2023-04-04T18:36:21+09:00 Computer/トピック/機械学習/機械学習応用/金融・財務/決済/Suica一時的に決済機能の不具合決済サーバー復旧のめど立たず「今後も不具合発生する可能性」JR東日本 - TBS NEWS DIG
 URL=https://newsdig.tbs.co.jp/articles/-/415551?display=1
 
@@ -460080,6 +460182,9 @@ URL=https://x.com/GipI0dWNY7T73UE/status/2106734270761111999
 
 =2025-01-03T13:11:24+09:00 Computer/トピック/機械学習/機械学習応用/金融・財務/決済/Xユーザーのナイトさん- 「飛行機はQRコードが多いけど、ものすごく遅い。あれを日本の大都市圏で採用したらかなり怖い。大事故が起きても不思議ではないと思う。
 URL=https://x.com/knight_04/status/1875032188724646096
+
+=2026-11-27T22:17:48+09:00 Computer/トピック/機械学習/機械学習応用/金融・財務/決済/Xユーザーのパウロさん- 「新宿のSuicaペンギン像が鉄博へ移るのは、「IP契約の終了後も現物を残すためのウマい言い訳（大義名分）」だと思う。
+URL=https://x.com/kokorogadaijiyo/status/2126304486172074100
 
 =2025-08-09T21:51:31+09:00 Computer/トピック/機械学習/機械学習応用/金融・財務/決済/Xユーザーのフモトさん- 「Mastercardの規制内容を見ると、キリスト教的価値観が色濃く反映されているのが分かります。「獣姦禁止」や「芸術的価値を欠く性的描写の禁止」などは国際的な人権基準というより、宗教的タブーそのものです。」 - X
 URL=https://x.com/SFumoto/status/1954163632197206385
