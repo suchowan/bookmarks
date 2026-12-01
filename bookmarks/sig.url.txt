@@ -13,6 +13,9 @@ URL=https://gigazine.net/news/20230123-apple-lisa-goes-open-source/
 =2016-06-21T09:57:40+09:00 Computer/OS/2016年版、Dockerのすべてが5分でわかるまとめ!(コマンド一覧付き) - paiza開発日誌
 URL=http://paiza.hatenablog.com/entry/docker_intro
 
+=2026-11-26T08:16:54+09:00 Computer/OS/24KBの「LLM専用OS」が登場　全てアセンブリでLinuxを排し、llama.cppより最大54%高速 - テクノエッジ TechnoEdge
+URL=https://www.techno-edge.net/article/2026/11/26/5824.html
+
 =2018-10-11T16:00:00+09:00 Computer/OS/24年の時を経てバージョンアップした「AmigaOS 3.1.4」が正式リリース - GIGA...
 URL=https://gigazine.net/news/20181011-amiga-os-new-version/
 
@@ -1578,6 +1581,9 @@ URL=https://gigazine.net/news/20250628-craig-federighi-ipados-macos/
 
 =2024-07-19T11:11:59+09:00 Computer/OS/iOS/iPadにUbuntu 22.04をインストールする #iPadOS - Qiita
 URL=https://qiita.com/Teggu/items/5951dc91a98644467846
+
+=2026-12-01T09:43:55+09:00 Computer/OS/iOS/iPadに「79gのマウス」を足したら、MacBookを持ち歩く必要がなくなった - ライフハッカー・ジャパン
+URL=https://www.lifehacker.jp/article/2610-lht-logicool-mobi-fold-review-upe/
 
 =2022-03-30T02:09:00+09:00 Computer/OS/iOS/iPadに入れるSIMで悩んでる人お待たせ。基本料0円のpovo2.0が対応！ ギズモード・ジャパン
 URL=https://www.gizmodo.jp/2022/03/povo-ipad.html
@@ -3348,6 +3354,9 @@ URL=https://x.com/ShinyaMatsuura/status/1835853526876217359
 
 =2025-09-10T13:29:55+09:00 Computer/OS/iOS/Xユーザーの桧原くみさん- 「少し話違うけど、社員が渋谷で紛失したiPhoneが蒲田の一般住宅に移動しているのを情シス私はしっかり見ていて、数日間動く気配がないから「警告文表示させて驚かせようぜ！」って脅し文章送信しまくってたら翌日匿名で警察に届
 URL=https://x.com/kumi_hino/status/1965633814556008857
+
+=2026-11-30T08:04:02+09:00 Computer/OS/iOS/Xユーザーの梶谷健人 - KAJIさん- 「iPhoneの開発は、スティーヴ・ジョブズがある男を嫌っていたおかげで始まったと、アップル社の元幹部スコット・フォーストールは述べている。
+URL=https://x.com/kajikent/status/2127176791181975899
 
 =2026-02-16T11:27:13+09:00 Computer/OS/iOS/Xユーザーの梶谷健人さん- 「iOSアプリを申請する前にApp Storeのガイドラインに即しているかを自動チェックしてくれるClaude Code Skill。
 URL=https://x.com/kajikent/status/2023222605038416374
@@ -5488,6 +5497,9 @@ URL=https://japan.cnet.com/article/35139779/
 =2022-07-08T09:57:26+09:00 Computer/OS/iOS/ジョブズが「失敗する」と言ったiPadの誕生秘話とその変遷 - AppBank
 URL=https://www.appbank.net/2022/07/08/technology/2260021.php
 
+=2026-11-26T08:08:51+09:00 Computer/OS/iOS/ジョブズが否定した「タッチ操作」をAppleが採用した理由。過去の正解に縛られない決断 - ライフハッカー・ジャパン
+URL=https://www.lifehacker.jp/article/2611-steve-jobs-told-tim-cook-never-to-ask-this-1-question-apples-new-touchscreen-mac-explains-why/
+
 =2022-02-08T10:51:08+09:00 Computer/OS/iOS/ジョブズが残した「iPadの愛すべき欠点」をGoogleが解決してしまう AppBank
 URL=https://www.appbank.net/2022/02/08/technology/2191640.php
 
@@ -6027,6 +6039,9 @@ URL=https://iphone-mania.jp/news-572448/
 
 =2024-03-20T10:00:00+09:00 Computer/OS/iOS/初心者が選んではいけないスマートフォン　iPhoneとAndroidの共通NGポイント- ITmedia Mobile
 URL=https://www.itmedia.co.jp/mobile/articles/2403/20/news064.html
+
+=2026-11-27T15:22:00+09:00 Computer/OS/iOS/初期iPhoneは「携帯電話としてあり得ない」と思った　ガングロギャルが教えてくれた“技術普及の絶対条件”：私とモバイルの25年 - ITmedia Mobile
+URL=https://www.itmedia.co.jp/mobile/articles/2611/27/news079.html
 
 =2021-09-19T07:08:49+09:00 Computer/OS/iOS/劇的に進化！フルディスプレイ搭載で5Gに対応した「iPad mini」の買い得度｜@DIME アットダイム
 URL=https://dime.jp/genre/1220733/
@@ -6886,6 +6901,9 @@ URL=https://www.gizmodo.jp/2024/11/iphone-ios18-1-record-call.html
 =2023-11-07T19:24:00+09:00 Computer/OS/iOSでもAndroidでもない新たなOS｢BlueOS｣ってどんなOS？ - ギズモード・ジャパン
 URL=https://www.gizmodo.jp/2023/11/vivo-blueos.html
 
+=2026-11-26T11:00:47+09:00 Computer/OS/LLMが動くだけのOS。24KBの全アセンブリ製Qwen3-0.6B専用 - PC Watch
+URL=https://pc.watch.impress.co.jp/docs/news/2159364.html
+
 =2026-04-08T08:06:33+09:00 Computer/OS/MacOS/-廃棄チップ-で作ったMacBook Neo、売れすぎてAppleが困っている？次期モデルはA19 Pro・RAM 12GBに進化か - ゴリミー
 URL=https://gori.me/macbookneo/165318
 
@@ -7402,6 +7420,9 @@ URL=https://twitter.com/keiji_ariyama/status/1539902268606410754
 =2022-05-26T07:30:00+09:00 Computer/OS/MacOS/Linuxサーバーを「macOS」から監視するには--「ServerCat」を使って簡単に - ZDNet Japan
 URL=https://japan.zdnet.com/article/35187907/
 
+=2026-11-26T06:00:00+09:00 Computer/OS/MacOS/Linux上で完全なmacOS GUIユーザー空間を実現する「xnulinux」 - GIGAZINE
+URL=https://gigazine.net/news/20261126-xnu-linux/
+
 =2023-01-19T12:16:53+09:00 Computer/OS/MacOS/M1 Mac miniやM1 Pro-Max MacBook Proが値下げ！Mac整備済商品の最新情報（2023年1月19日更新） - ゴリミー
 URL=https://gori.me/sale/apple-refurbished/146031
 
@@ -7545,6 +7566,9 @@ URL=https://gori.me/macbookair/158490
 
 =2026-01-30T05:10:31+09:00 Computer/OS/MacOS/M4 MacでChromeOS Flexを動かす #ChromeOSFlex - Qiita
 URL=https://qiita.com/gerrard15/items/9fe509d64ff5c949d988
+
+=2026-11-27T08:09:03+09:00 Computer/OS/MacOS/M4 Max MacBook Proは持て余すどころか、仕事の幅を広げてくれる一台だった - ライフハッカー・ジャパン
+URL=https://www.lifehacker.jp/article/2611-lht-m4-max-macbook-pro/
 
 =2024-11-07T21:30:00+09:00 Computer/OS/MacOS/M4 Max、最新のCore Ultra 9やRyzen 9と比べてもブッチギリのベンチマークスコアを叩き出す - ギズモード・ジャパン
 URL=https://www.gizmodo.jp/2024/11/m4-max-benchmark-score.html
@@ -12394,6 +12418,9 @@ URL=https://www.gizmodo.jp/article/pixel11-magic-capture/
 =2024-01-10T07:00:00+09:00 Computer/OS/Unix/Android/写真撮影後に表情を入れ替えてしまうGoogle Pixel 8のAI機能「ベストテイク」が物議を醸す - GIGAZINE
 URL=https://gigazine.net/news/20240110-google-pixel-8-best-take/
 
+=2026-11-27T09:13:28+09:00 Computer/OS/Unix/Android/出荷時からマルウェア入りのAndroid端末が急増。なんと月91万台に - すまほん!!
+URL=https://smhn.info/202611-keenadu-preinstalled-android-malware-220000
+
 =2024-03-20T10:00:00+09:00 Computer/OS/Unix/Android/初心者が選んではいけないスマートフォン　iPhoneとAndroidの共通NGポイント- ITmedia Mobile
 URL=https://www.itmedia.co.jp/mobile/articles/2403/20/news064.html
 
@@ -13801,6 +13828,9 @@ URL=https://gigazine.net/news/20240306-why-linux-is-finally-gaining-popularity/
 =2026-01-01T15:46:17+09:00 Computer/OS/Unix/Linux上でWindowsアプリをシームレスに動かせるオープンソースツール「WinBoat」 - GIGAZINE
 URL=https://gigazine.net/news/20260101-winboat/
 
+=2026-11-26T06:00:00+09:00 Computer/OS/Unix/Linux上で完全なmacOS GUIユーザー空間を実現する「xnulinux」 - GIGAZINE
+URL=https://gigazine.net/news/20261126-xnu-linux/
+
 =2026-04-30T06:08:47+09:00 Computer/OS/Unix/Linux主要ディストリビューションに影響する732バイト脆弱性「Copy Fail」、各ベンダーの対応状況
 URL=https://innovatopia.jp/cyber-security/cyber-security-news/99703/
 
@@ -14244,6 +14274,9 @@ URL=https://gihyo.jp/admin/clip/01/ubuntu-topics/202312/08
 
 =2025-07-11T06:39:21+09:00 Computer/OS/Unix/Ubuntu/Ubuntu 25.10（questing）の開発; Raspberry Piのブートシステムの変更 - gihyo.jp
 URL=https://gihyo.jp/admin/clip/01/ubuntu-topics/202507/11
+
+=2026-11-27T10:33:00+09:00 Computer/OS/Unix/Ubuntu/Ubuntu Core Desktopの計画、Ubuntu 27.04（tenacious）の開発：“warty-launcher” - gihyo.jp
+URL=https://gihyo.jp/admin/clip/01/ubuntu-topics/202611/27
 
 =2017-03-26T10:38:48+09:00 Computer/OS/Unix/Ubuntu/Ubuntu に Google ドライブをマウントする まだプログラマーですが何か？
 URL=http://dotnsf.blog.jp/archives/1065048609.html
@@ -14742,6 +14775,9 @@ URL=https://gihyo.jp/article/2025/11/daily-linux-251127
 
 =2022-02-03T13:11:39+09:00 Computer/OS/Unix/WebAssembly製のx86仮想マシン「WebVM」が登場、Webブラウザ上でLinuxや各種コマンド、アプリがそのまま実行可能 － Publickey
 URL=https://www.publickey1.jp/blog/22/webassemblyx86webvmweblinux.html
+
+=2026-11-30T15:43:00+09:00 Computer/OS/Unix/WebブラウザでLinuxが動作する「unkernel 0.3」リリース、USBやシリアルポート、Bluetoothをサポート - gihyo.jp
+URL=https://gihyo.jp/article/2026/11/unkernel-03
 
 =2018-09-25T12:00:00+09:00 Computer/OS/Unix/Windows 10での実行に最適化されたLinuxディストリビューション「WLinux」が登...
 URL=https://gigazine.net/news/20180925-wlinux-windows-linux/
@@ -18475,6 +18511,9 @@ URL=https://forest.watch.impress.co.jp/docs/news/insiderpre/2145484.html
 =2026-06-12T06:27:28+09:00 Computer/OS/Windows/Windows 11、スタートメニューが劇的に速くなる「低遅延プロファイル」を提供開始 - XenoSpectrum
 URL=https://xenospectrum.com/windows-11-june-2026-low-latency-profile/
 
+=2026-12-01T08:00:00+09:00 Computer/OS/Windows/Windows 11、スマホやタブレットを「モバイルモニターとして活用」するアプデ準備中か - ギズモード・ジャパン
+URL=https://www.gizmodo.jp/article/windows11-android-monitor/
+
 =2025-03-29T06:38:24+09:00 Computer/OS/Windows/Windows 11、全エディションでMicrosoftアカウント必須に - オフラインインストールの終焉か - イノベトピア
 URL=https://innovatopia.jp/cyber-security/cyber-security-news/50381/
 
@@ -19134,6 +19173,9 @@ URL=https://gigazine.net/news/20250908-mitchivin-xp/
 
 =2025-05-07T08:53:00+09:00 Computer/OS/Windows/Windows、「設定どこ？」のイライラを軽減するAIエージェントを追加へ - CNET Japan
 URL=https://japan.cnet.com/article/35232632/
+
+=2026-11-27T09:57:40+09:00 Computer/OS/Windows/Windowsから「Telnet」が消える　マイクロソフトが削除を予告、古い運用は大丈夫か ｜ビジネス+IT
+URL=https://www.sbbit.jp/article/cont1/188815
 
 =2023-06-14T14:33:03+09:00 Computer/OS/Windows/WindowsがMacに大変身！ 仕事効率を高める5つのmacOS風機能【今日のワークハック】 - ライフハッカー・ジャパン
 URL=https://www.lifehacker.jp/article/2306-best-mac-features-windows-apps/
@@ -23062,6 +23104,9 @@ URL=https://www.recordchina.co.jp/b932290-s25-c30-d0198.html
 =2026-10-25T09:00:00+09:00 Computer/OS/ファイルシステム「ZFS」の内部構造や動作原理をアニメーションや図解を通じて無料で学べる「Uberblok」 - GIGAZINE
 URL=https://gigazine.net/news/20261025-uberblok/
 
+=2026-11-27T09:15:00+09:00 Computer/OS/ファイル送受信ツール「LocalSend」v1.19.0が公開、CLI版の送信コマンドを刷新 - 窓の杜
+URL=https://forest.watch.impress.co.jp/docs/news/2159771.html
+
 =2022-09-30T11:06:00+09:00 Computer/OS/ファミコンで動作するGUI付きOS「NESOS」が爆誕 - GIGAZINE
 URL=https://gigazine.net/news/20220930-family-computer-nesos/
 
@@ -24958,6 +25003,9 @@ URL=http://japanese.engadget.com/2017/08/23/galaxy-note-8/
 =2025-03-13T22:30:00+09:00 Computer/ハードウェア/Galaxy Ringは｢純正スマホとの連携｣がいかに重要かわかりました _ ギズモード・ジャパン
 URL=https://www.gizmodo.jp/2025/03/galaxy-ring-with-s25.html
 
+=2026-11-29T09:22:36+09:00 Computer/ハードウェア/Galaxy S25、米国輸入禁止命令。日本企業特許侵害で - すまほん!!
+URL=https://smhn.info/202611-galaxy-s25-us-import-ban-maxell-patent-itc
+
 =2017-05-05T08:01:57+09:00 Computer/ハードウェア/Galaxy S8 S8+のBixbyはラップやビートボックスをプレイできるらしい、「私はSiriより優れて」 ｜ ガジェット通信
 URL=http://getnews.jp/archives/1725105
 
@@ -25327,6 +25375,9 @@ URL=https://bunshun.jp/articles/-/70962
 =2023-07-18T05:05:41+09:00 Computer/ハードウェア/iPadで紙のような描き心地を実現！ ナカバヤシの「着脱式ペーパータッチフィルム・ケント紙タイプ」 ｜デザインを深掘り MdN
 URL=https://www.mdn.co.jp/news/6395
 
+=2026-12-01T09:43:55+09:00 Computer/ハードウェア/iPadに「79gのマウス」を足したら、MacBookを持ち歩く必要がなくなった - ライフハッカー・ジャパン
+URL=https://www.lifehacker.jp/article/2610-lht-logicool-mobi-fold-review-upe/
+
 =2017-06-06T07:57:01+09:00 Computer/ハードウェア/iPadの再臨。スティーブ・ジョブズの予言は的中するか
 URL=https://www.buzzfeed.com/jp/bfjapannews/cf-w173?utm_term=.cr9RAp2w9#.kiDpZPwdb
 
@@ -25542,6 +25593,9 @@ URL=https://wired.jp/article/apple-macbook-pro-m3-max-16-inch/
 
 =2024-03-05T16:21:29+09:00 Computer/ハードウェア/M3搭載新型MacBook Airの陰に隠れた「お買い得」Mac - Forbes JAPAN 公式サイト（フォーブス ジャパン）
 URL=https://forbesjapan.com/articles/detail/69525
+
+=2026-11-27T08:09:03+09:00 Computer/ハードウェア/M4 Max MacBook Proは持て余すどころか、仕事の幅を広げてくれる一台だった - ライフハッカー・ジャパン
+URL=https://www.lifehacker.jp/article/2611-lht-m4-max-macbook-pro/
 
 =2024-11-03T07:05:22+09:00 Computer/ハードウェア/M4-M4 Pro搭載Mac Miniの進化を前モデルと比較-デザインや仕様の違いは？ - iPhone Mania
 URL=https://iphone-mania.jp/mac-590056/
@@ -29404,6 +29458,9 @@ URL=http://www.itmedia.co.jp/lifestyle/articles/1702/13/news092.html
 =2017-06-01T07:16:46+09:00 Computer/ハードウェア/なぜ今、ソニーがおもちゃを作るのか　「toio」開発の狙い - ITmedia NEWS
 URL=http://www.itmedia.co.jp/news/articles/1706/01/news150.html
 
+=2026-11-27T15:00:00+09:00 Computer/ハードウェア/なぜ現場の作業員は保護ケースを外してしまうのか　TOUGHBOOK初のCopilot+ PC「FZ-G3」が挑んだ“頑丈／軽量／長時間駆動“の同時実現 - ITmedia PC USER
+URL=https://www.itmedia.co.jp/pcuser/articles/2611/27/news028.html
+
 =2022-12-26T10:33:38+09:00 Computer/ハードウェア/なぜ？　バッテリーを交換できるスマートフォンが減った2つの理由 - ITmedia Mobile
 URL=https://www.itmedia.co.jp/mobile/articles/2212/25/news021.html
 
@@ -29797,6 +29854,9 @@ URL=https://www.gizmodo.jp/article/popular-bars-and-restaurants-are-banning-smar
 =2025-06-06T08:20:00+09:00 Computer/ハードウェア/イトーキのタスクチェア「Act2」が採用した“呼吸する座面”の秘密 - Impress Watch
 URL=https://www.watch.impress.co.jp/docs/topic/2018399.html
 
+=2026-11-27T07:00:00+09:00 Computer/ハードウェア/イトーキ中央研究所を大公開　“新陳代謝する”オフィス空間と家具の実現へ：3Dプリンタの可能性を探る - MONOist
+URL=https://monoist.itmedia.co.jp/mn/articles/2611/27/news016.html
+
 =2021-10-19T00:00:00+09:00 Computer/ハードウェア/イヤフォンとスマートウォッチを一体化！？ 2億円を集めた「Wearbuds Watch」の第3世代が登場 Techable(テッカブル)
 URL=https://techable.jp/archives/164723
 
@@ -30102,6 +30162,9 @@ URL=https://k-tai.watch.impress.co.jp/docs/news/1574204.html
 
 =2017-10-25T10:25:44+09:00 Computer/ハードウェア/クリエイターの作業を革新する最新型入力デバイス 「O2」 販売開始｜株式会社BRAIN MAG...
 URL=https://prtimes.jp/main/html/rd/p/000000003.000028298.html
+
+=2026-11-27T10:10:01+09:00 Computer/ハードウェア/クリエーターのための左手デバイス「GBC24」一般発売開始　24キー・親指のジョイスティック・回転ダイヤルを1台に - 電脳甲板工廠のプレスリリース
+URL=https://prtimes.jp/main/html/rd/p/000000004.000193436.html
 
 =2024-11-03T20:00:00+09:00 Computer/ハードウェア/クルマのフロントガラス、大画面3Dモニターにするといいのでは _ ギズモード・ジャパン
 URL=https://www.gizmodo.jp/2024/11/ceatec-dual-move.html
@@ -32773,6 +32836,9 @@ URL=https://www.itmedia.co.jp/mobile/articles/2403/20/news064.html
 =2025-03-10T18:55:00+09:00 Computer/ハードウェア/初心者でも簡単。組み立て20分＆全自動キャリブレーションの3Dプリンターが3万円台に！ - ギズモード・ジャパン
 URL=https://www.gizmodo.jp/2025/03/amazon-timesale-2025-0310-2.html
 
+=2026-11-27T15:22:00+09:00 Computer/ハードウェア/初期iPhoneは「携帯電話としてあり得ない」と思った　ガングロギャルが教えてくれた“技術普及の絶対条件”：私とモバイルの25年 - ITmedia Mobile
+URL=https://www.itmedia.co.jp/mobile/articles/2611/27/news079.html
+
 =2025-05-11T16:35:00+09:00 Computer/ハードウェア/初登場時はボロカスに言われたけど…その後に成功したガジェットたち _ ギズモード・ジャパン
 URL=https://www.gizmodo.jp/2025/05/gadget-strikes-back-1.html
 
@@ -33432,6 +33498,9 @@ URL=https://techable.jp/archives/222844
 
 =2022-10-05T08:20:00+09:00 Computer/ハードウェア/折れないスマホには戻れない 25万円の「Galaxy Z Fold4」を購入した【石野純也のモバイル通信SE】-Impress Watch
 URL=https://www.watch.impress.co.jp/docs/series/ishino/1444565.html
+
+=2026-11-28T09:58:07+09:00 Computer/ハードウェア/持ち歩ける作業環境。これ1つでどこでもデュアルディスプレイ化 #これ買ってよかった - ライフハッカー・ジャパン
+URL=https://www.lifehacker.jp/article/2611-korekai-mobilemonitorstand-magnet-igl/
 
 =2022-04-27T06:23:38+09:00 Computer/ハードウェア/持続時間2倍・外部電源でガン冷え　「REON POCKET 3」を試して分かったその進化っぷり：小寺信良のIT大作戦 - ITmedia NEWS
 URL=https://www.itmedia.co.jp/news/articles/2204/27/news041.html
@@ -34185,6 +34254,9 @@ URL=https://www.gizmodo.jp/2025/05/sega-pricamera.html
 
 =2025-09-04T20:00:00+09:00 Computer/ハードウェア/画面が伸びるLenovoのノートPC。ギミックだけじゃなくスペックも高いけど… _ ギズモード・ジャパン
 URL=https://www.gizmodo.jp/2025/09/lenovo-thinkbook-plus-gen-6-rollable-review.html
+
+=2026-11-26T12:00:00+09:00 Computer/ハードウェア/画面に映り込まず、デスク全体が明るい！　BenQ初のデュアルディスプレイ対応ライト「ScreenBar Max」＆iMac専用「iScreenBar」を試す - ITmedia PC USER
+URL=https://www.itmedia.co.jp/pcuser/articles/2611/26/news022.html
 
 =2023-05-19T11:36:00+09:00 Computer/ハードウェア/画面のないノートPC「Spacetop」を体験--ARメガネで無数のウィンドウを表示 - CNET Japan
 URL=https://japan.cnet.com/article/35204035/
@@ -36514,6 +36586,9 @@ URL=https://twitter.com/CasseCool/status/1748197044609831350
 =2024-02-24T09:06:26+09:00 Entertainment/ゲーム/その他/XユーザーのSpicaさん- 「任天堂の各ゲームコンソールで最も売れたゲームTop 10 マリオは孝行息子だね https---t.co-fSCzrFiUf6」 - X
 URL=https://twitter.com/CasseCool/status/1761180749699662019
 
+=2026-11-29T17:33:43+09:00 Entertainment/ゲーム/その他/XユーザーのSpicaさん- 「史上最も売れたビデオゲームシリーズ 日本のゲーム会社が20世紀の遺産で食べていることが分かる。
+URL=https://x.com/CasseCool/status/2126957767332340068
+
 =2023-08-22T11:56:47+09:00 Entertainment/ゲーム/その他/XユーザーのSpicaさん- 「史上最も稼いでいるキャラはPokemon メディアフランチャイズ歴代売上Top 50 上位は日本勢とUS勢ばかり＋せいぜいUK 日本がアングロサクソン文化に対抗できてきた唯一の勢力なのは、世界展開前に足場を固められる巨
 URL=https://twitter.com/CasseCool/status/1693819477950083079
 
@@ -37171,6 +37246,9 @@ URL=https://x.com/iwabun1927/status/2100359324044345391
 =2025-09-03T09:14:46+09:00 Entertainment/ゲーム/その他/Xユーザーの川口晃平 (古墳系男子)さん- 「大炎上して話題になっていた日本を舞台にした「アサシンクリード シャドウズ」、メーカーからの依頼で「葵上」の謡を吹き込んだのですが、プレイしておらず、どんなシーンになってるのか知らなかったのですが、こんな感
 URL=https://x.com/ottsumakuttsu09/status/1963032887164641531
 
+=2026-11-28T22:15:48+09:00 Entertainment/ゲーム/その他/Xユーザーの平野佳菜@モノカキ工房スズシロ屋さん- 「29年前に私が描（書）いたドット絵と文字、懐かしいです メダロットの4つのパーツの重なり部分をモノクロ3色（+透明1色）、レイヤーはBGとOBJの2枚のみというゲームボーイの仕様に落
+URL=https://x.com/HiranoKanaS/status/2126666368749809722
+
 =2024-09-25T09:12:47+09:00 Entertainment/ゲーム/その他/Xユーザーの徳重龍徳 @ハチワレ好き-グラビア評論家さん- 「「Ghost of Yotei」がなぜ対馬の次の舞台に北海道羊蹄山を選んだのか。NYTの記事に書いてある。
 URL=https://x.com/tatsunoritoku/status/1838733351303385446
 
@@ -37690,6 +37768,9 @@ URL=https://wired.jp/article/palworld-pokemon-with-guns-steam-success/
 =2023-07-08T02:11:05+09:00 Entertainment/ゲーム/その他/「ファイナルファンタジーXVI」はダークでグロテスクだが、その根底にはシリーズの伝統があった：ゲームレビュー WIRED.jp
 URL=https://wired.jp/article/final-fantasy-xvi-review/
 
+=2026-11-29T00:00:00+09:00 Entertainment/ゲーム/その他/「ファイナルファンタジーXV」10周年 - GAME Watch
+URL=https://game.watch.impress.co.jp/docs/kikaku/2159026.html
+
 =2022-01-14T08:09:00+09:00 Entertainment/ゲーム/その他/「フォートナイト」、「GeForce NOW」でベータ配信へ--iOSAndroidでプレイ可能に - CNET Japan
 URL=https://japan.cnet.com/article/35182062/
 
@@ -37971,6 +38052,9 @@ URL=https://www.gizmodo.jp/2024/12/mutek-jp-pro-conference-2024-mawari.html
 
 =2023-07-12T04:44:30+09:00 Entertainment/ゲーム/その他/『Project Tanuki』発表。タヌキの郵便局員として働くゲーム
 URL=https://news.denfaminicogamer.jp/news/230712r
+
+=2026-11-26T07:09:51+09:00 Entertainment/ゲーム/その他/『Slay the Spire 2』の超難関アセンション10を「80％クリアできるAI」が誕生。142億回の決断と“先読み”で、猛者の領域に - AUTOMATON
+URL=https://automaton-media.com/articles/newsjp/20261126-481134/
 
 =2026-07-26T08:16:41+09:00 Entertainment/ゲーム/その他/『Slay the Spire』が初見でも上手い人は「再確認が少ない」「視野が広い」傾向との研究結果。“次の一手”に繋げるゲームの上手さと“視線移動”の関係を解き明かす試み - AUTOMATON
 URL=https://automaton-media.com/articles/newsjp/20260726-456706/
@@ -39445,6 +39529,9 @@ URL=https://www.ndw.jp/mario-interview-230425/
 =2021-10-08T13:25:00+09:00 Entertainment/ゲーム/その他/マルウェア感染が最悪なゲームは群を抜いて「Minecraft」、この1年で22万人以上が感染 - CNET Japan
 URL=https://japan.cnet.com/article/35177781/
 
+=2026-11-30T09:50:25+09:00 Entertainment/ゲーム/その他/マルチ対応“地球に迫る小惑星”解体ゲーム『No Asteroids』がSteamで新たなブーム、同接約2万人に。「500万立方m」の岩をひたすら削る、間に合わないと滅亡 - AUTOMATON
+URL=https://automaton-media.com/articles/newsjp/20261130-481699/
+
 =2022-02-10T18:05:00+09:00 Entertainment/ゲーム/その他/マーベラス、独自のエモーショナルAIシステムを搭載したジュブナイルRPG「LOOP8」 - CNET Japan
 URL=https://japan.cnet.com/article/35183395/
 
@@ -40185,6 +40272,9 @@ URL=https://gigazine.net/news/20250916-borderlands-4-criticism/
 
 =2016-09-15T18:25:38+09:00 Entertainment/ゲーム/その他/月額1,480円の「ポケモンGO」専用iPhone5Sレンタルサービス事前申し込み開始 - GAME Watch
 URL=http://game.watch.impress.co.jp/docs/news/1010968.html
+
+=2026-11-24T06:00:00+09:00 Entertainment/ゲーム/その他/月額1000円台のVPSで“自分専用AIテスト環境”を作れる！　さくらのVPS＋さくらのAI Engine＋OpenCodeでゲーム開発に挑戦【清水理史の「イニシャルB」【特別編】】 - INTERNET Watch
+URL=https://internet.watch.impress.co.jp/docs/topic/shimizu_sp/2126965.html
 
 =2021-05-16T22:02:03+09:00 Entertainment/ゲーム/その他/朝日新聞(asahi shimbun）さんはTwitterを使っています 「米小売店でポケモンカード販売停止　人気過熱で銃騒動も httpst.coLTNJnIpsHn」 Twitter
 URL=https://twitter.com/asahi/status/1393914643521761281
@@ -59232,6 +59322,9 @@ URL=https://x.com/29silicon/status/2122128032643289430
 
 =2026-07-22T15:39:10+09:00 Science/化学/Xユーザーのモトさん- 「論文に書いてある実験手順（実験項）に従って、「room temperature＝室温」で化合物を反応させても全くうまくいかない…なんてことは普通にあるね。
 URL=https://x.com/29silicon/status/2079818518800060517
+
+=2026-11-28T15:13:58+09:00 Science/化学/Xユーザーのラテン語さんさん- 「制汗剤の8x4（エイトフォー）の由来は、有効成分の名前Hexachlordihydroxydiphenylmethanの文字数が32文字だからです。
+URL=https://x.com/latina_sama/status/2126560211527991618
 
 =2026-01-17T15:20:25+09:00 Science/化学/Xユーザーの三幸貿易公式さん- 「(･～･ ).｡oO(昔からこれ、輸入できない？って聞かれる回数が一番多い商品なんですよね。
 URL=https://x.com/SANKO_TRADING/status/2012409657407766654
@@ -109993,6 +110086,9 @@ URL=http://headlines.yahoo.co.jp/hl?a=20160507-00010001-newswitch-sctch
 =2014-09-05T16:09:34+09:00 Science/医学/「減塩で健康」はただの神話？「塩分量制限しすぎで悪影響」米国報告書で波紋 - 看護roo![カンゴルー]
 URL=https://www.kango-roo.com/learning/878/
 
+=2026-11-26T07:33:42+09:00 Science/医学/「溶けない」が原因で諦められていた新薬開発に道 20261130.pdf
+URL=https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2026/11/20261130.pdf
+
 =2024-06-25T09:25:33+09:00 Science/医学/「溶連菌」の感染が止まらない…患者が過去10年で最多　大人も要注意！手足の壊死・多臓器不全　死に至るケースも｜FNNプライムオンライン
 URL=https://www.fnn.jp/articles/-/718556
 
@@ -119725,6 +119821,9 @@ URL=https://natgeo.nikkeibp.co.jp/atcl/web/15/403964/111900166/
 =2018-10-17T18:42:54+09:00 Science/医学/第1回 「何を食べれば健康によいか」の根拠はここにある ナショナルジオグラフィック日本版サイト
 URL=https://natgeo.nikkeibp.co.jp/atcl/web/18/101700018/101700001/
 
+=2026-11-10T06:10:51+09:00 Science/医学/第1回　自力で「捨てられない」原因（前編） - ナショナル ジオグラフィック日本版サイト
+URL=https://natgeo.nikkeibp.co.jp/nng/article/20120313/302256/
+
 =2022-07-25T09:19:13+09:00 Science/医学/第2の天然痘になるか 広がるサル痘 - 日経サイエンス
 URL=https://www.nikkei-science.com/202209_034.html
 
@@ -119970,6 +120069,9 @@ URL=https://newswitch.jp/p/48638
 
 =2025-07-28T16:58:32+09:00 Science/医学/糖尿病と診断された方の腎臓病悪化を早期予測！｜ニュース＆イベント｜順天堂大学
 URL=https://www.juntendo.ac.jp/news/23775.html
+
+=2026-11-30T09:54:26+09:00 Science/医学/糖尿病の入院食が「角砂糖18個分」…血糖値478で緊急入院した作家に、病院が“大盛り白米”を出した根深い矛盾 - 文春オンライン
+URL=https://bunshun.jp/articles/-/94020
 
 =2025-04-13T06:35:12+09:00 Science/医学/糖尿病の原因は「食べすぎ」「運動不足」の生活習慣ではない!-…多くの日本人が“避けられない”糖尿病になる原因【糖尿病専門医が解説】 - THE GOLD 60
 URL=https://gentosha-go.com/articles/-/68058
@@ -121350,6 +121452,9 @@ URL=https://gigazine.net/news/20240829-type-2-diabetes-prevented-diet-exercise/
 
 =2022-11-21T08:07:11+09:00 Science/医学/部屋が寒すぎる……すると人体はどうなるのか - BBCニュース
 URL=https://www.bbc.com/japanese/features-and-analysis-63694181
+
+=2026-11-29T13:24:44+09:00 Science/医学/都会は地方の2倍歩く　1日あたり約30分の差、生活習慣病のリスク低下へ…目安は8千歩 - 産経ニュース
+URL=https://www.sankei.com/article/20261129-JSPGR35CDNIVRI4HIGJPGXAINM/
 
 =2024-07-19T06:20:16+09:00 Science/医学/都内在住 ３０代男性がはしか感染 ことし都内で確認は８人目｜NHK 首都圏のニュース
 URL=https://www3.nhk.or.jp/shutoken-news/20240719/1000106594.html
@@ -137896,6 +138001,9 @@ URL=https://sorae.info/astronomy/20240128-n79.html
 =2022-03-22T16:31:31+09:00 Science/天文学/トピック/ジェイムズ・ウェッブ宇宙望遠鏡が撮影した鮮明な写真が公開される、はるか彼方の銀河が映り込むほどの精度 - GIGAZINE
 URL=https://gigazine.net/news/20220322-james-webb-space-telescope-alignment-milestone/
 
+=2026-12-01T09:21:53+09:00 Science/天文学/トピック/ジェイムズ・ウェッブ宇宙望遠鏡が書き換える、宇宙理論の“常識” - WIRED.jp
+URL=https://wired.jp/article/james-webb-space-telescope-changing-astronomers-universe/
+
 =2022-08-04T05:41:15+09:00 Science/天文学/トピック/ジェイムズ・ウェッブ宇宙望遠鏡が次に捉える驚異とは - CNET Japan
 URL=https://japan.cnet.com/article/35190688/
 
@@ -139660,6 +139768,9 @@ URL=http://www.astroarts.co.jp/article/hl/a/9939_pluto
 =2026-05-03T05:25:35+09:00 Science/天文学/トピック/冥王星はなぜ「惑星ではない」のか　天文学者が明かす除名の科学的根拠 - Forbes JAPAN 公式サイト（フォーブス ジャパン）
 URL=https://forbesjapan.com/articles/detail/96780
 
+=2026-12-01T09:24:08+09:00 Science/天文学/トピック/冥王星を外した「惑星の定義」、実は太陽系の外では通用しない - ナショナル ジオグラフィック日本版サイト
+URL=https://natgeo.nikkeibp.co.jp/atcl/news/26/082600477/
+
 =2016-01-24T00:00:00+09:00 Science/天文学/トピック/冥王星を殺したのは私です (飛鳥新社ポピュラーサイエンス) %7c マイク・ブラウン, 梶山あゆみ %7c 本 %7c Amazon.co.jp
 URL=http://www.amazon.co.jp/dp/4864101620/
 
@@ -140007,6 +140118,9 @@ URL=https://sorae.info/astronomy/20220813-butterfly-galaxies.html
 
 =2021-06-15T04:26:50+09:00 Science/天文学/トピック/合体する銀河Arp 299に存在する謎の「超大光度X線源」とは？ sorae 宇宙へのポータルサイト
 URL=https://sorae.info/astronomy/20210615-arp299.html
+
+=2026-11-30T09:41:44+09:00 Science/天文学/トピック/合体する銀河をつなぐ青き星々の流れ　ハッブル宇宙望遠鏡が観測した相互作用銀河「Arp 194」
+URL=https://sorae.info/astronomy/20261130-arp-194.html
 
 =2026-10-27T07:25:41+09:00 Science/天文学/トピック/合体で誕生した巨大なブラックホールは銀河中心から弾き飛ばされる？　10年前の予測を検証
 URL=https://sorae.info/astronomy/20261027-ejected-smbh.html
@@ -142356,6 +142470,9 @@ URL=https://www.astroarts.co.jp/article/hl/a/13025_darkmatter
 
 =2026-05-25T15:05:41+09:00 Science/天文学/トピック/宇宙誕生 12 億年後、銀河は「住む場所」ですでに育ち方が違っていた - 観測成果 - すばる望遠鏡
 URL=https://subarutelescope.org/jp/results/2026/05/25/3715.html
+
+=2026-11-30T09:22:02+09:00 Science/天文学/トピック/宇宙誕生4億5千万年後の謎 観測史上最遠のリトル・レッド・ドットを東大が発見 - Forbes JAPAN 公式サイト（フォーブス ジャパン）
+URL=https://forbesjapan.com/articles/detail/108912
 
 =2023-11-14T10:25:54+09:00 Science/天文学/トピック/宇宙誕生から4億7千万年！「観測史上最古の超大質量ブラックホール」を発見！新しいBH形成理論の証拠に - ナゾロジー
 URL=https://nazology.net/archives/138319
@@ -153151,6 +153268,9 @@ URL=https://twitter.com/HumanSpace_JAXA/status/1767491444703653952
 =2025-12-24T17:31:25+09:00 Science/天文学/宇宙開発/XユーザーのILMA Express 2日目西え-52bさん- 「原稿で消化できなかったネタを、引用で貼っときます。 M274ミュールを月面で使えないか、NASAが本気で考えてたという話。ハンドルを下げ切って、人が地面に伏せながら運転す
 URL=https://x.com/ILMA_Express/status/2003745313019085283
 
+=2026-11-29T11:00:02+09:00 Science/天文学/宇宙開発/XユーザーのInstitute for the Study of Warさん- 「MORE- Continued Starshield disruptions risk jeopardizing Ukraine’s ability to
+URL=https://x.com/TheStudyofWar/status/2126858694407123399
+
 =2025-09-18T19:05:16+09:00 Science/天文学/宇宙開発/XユーザーのInternational Space Stationさん- 「The Cygnus XL cargo craft, packed with advanced medical and tech studies, is viewed fro
 URL=https://x.com/Space_Station/status/1968617308978381245
 
@@ -154975,6 +155095,9 @@ URL=https://x.com/shikishima/status/1808549580252033025
 =2023-09-16T22:46:04+09:00 Science/天文学/宇宙開発/Xユーザーのしきしま＠teardropさん- 「『はやぶさ２　最強ミッションの真実( https---t.co-HiDnyG9nBa ) 』 最近改めて読み直してるんですけど、3億キロ離れた惑星探査機へGOコマンド発行に至るまでの、ネゴと段取り、浪花
 URL=https://twitter.com/shikishima/status/1703042570140672293
 
+=2026-11-29T12:09:22+09:00 Science/天文学/宇宙開発/Xユーザーのしきしま＠teardropさん- 「いぶき衛星には通常運用のほかに「観測モードⅡ」というモードがある。モードⅡにはいると電力を消費するセンサやセンサ駆動機構、冷凍機の運用がとまり、中核の観測センサだけにリソースを集中させる。
+URL=https://x.com/shikishima/status/2126876142338740262
+
 =2024-05-03T19:22:12+09:00 Science/天文学/宇宙開発/Xユーザーのしきしま＠teardropさん- 「これまで幾度となく見てきたようにロケット1段目は役目を終え廃棄処分として地球に向けてただ落ちていく ･･･のでなく、切り離された1段目は射点への着陸のため再び姿勢制御を始めている（そして機体は帰還し整備
 URL=https://twitter.com/shikishima/status/1786340474393174455
 
@@ -156196,6 +156319,9 @@ URL=https://x.com/nvslive/status/2040071151452635229
 =2026-08-01T10:05:45+09:00 Science/天文学/宇宙開発/Xユーザーのネコビデオ ビジュアル ソリューションズさん- 「https---t.co-48d9uJUAdy」 - X
 URL=https://x.com/nvslive/status/2083358489083338937
 
+=2026-12-01T20:06:11+09:00 Science/天文学/宇宙開発/Xユーザーのネコビデオ ビジュアル ソリューションズさん- 「Isar Aerospaceが再利用型の大型ロケット開発を発表。
+URL=https://x.com/nvslive/status/2127720912975970812
+
 =2025-01-27T19:16:47+09:00 Science/天文学/宇宙開発/Xユーザーのネコビデオ ビジュアル ソリューションズさん- 「JAXAが、ほぼほぼ記者会見を生中継してるの実はかなりすごいと思います。　他の研究機関もやってないこと。
 URL=https://x.com/nvslive/status/1883821448344875021
 
@@ -157060,6 +157186,9 @@ URL=https://x.com/sinus_iridium/status/1985375039525621910
 =2025-01-21T00:29:15+09:00 Science/天文学/宇宙開発/Xユーザーの山田陽志郎 Yoshiro Yamadaさん- 「１月２０日１９時１１分、酒泉衛星発射センターから星河動力(Galactic Energy)の谷神星一号(CERES-1)ロケットにより、Yunyao-1 37～40 (云遥一号37～40)
 URL=https://x.com/sinus_iridium/status/1881363367878885435
 
+=2026-12-01T19:49:07+09:00 Science/天文学/宇宙開発/Xユーザーの山田陽志郎 Yoshiro Yamadaさん- 「１２月１日１０時４９分、広東省陽江市の南方の海上プラットフォームから固体ロケット 力箭一号(Lijian-1 or Kinetica-1)により、衛星測位関連企業の３機の衛星
+URL=https://x.com/sinus_iridium/status/2127716618050609429
+
 =2024-02-16T19:48:54+09:00 Science/天文学/宇宙開発/Xユーザーの山田陽志郎 Yoshiro Yamadaさん- 「２月１７日２１時０５分（現地時１７時３５分）インド南東部スリハリコタのサティッシュ・ダーワン宇宙センターからGSLVロケットで、インドの静止気象衛星 INSAT-3DS （２２７４ｋｇ）が
 URL=https://twitter.com/sinus_iridium/status/1758443326746095776
 
@@ -157749,6 +157878,9 @@ URL=https://x.com/thor_delta_1/status/2054019123546661128
 
 =2024-09-23T14:59:06+09:00 Science/天文学/宇宙開発/Xユーザーの迷譚亭小南・間諜x家族さん- 「タンクの材質の使い分け(チタン鍛造とケブラーフィラメントワインディング)が興味深い。 構造は板金やチャネル材が多用されており、あまりお金をかけていない印象。」 - X
 URL=https://x.com/thor_delta_1/status/1838095727412854869
+
+=2026-11-29T11:56:40+09:00 Science/天文学/宇宙開発/Xユーザーの迷譚亭小南・間諜x家族さん- 「・これはつまり、三菱電機に直接エンドユーザーとコミュニケーションして衛星を納入する能力がないことを暗示している。
+URL=https://x.com/thor_delta_1/status/2126872944567886200
 
 =2025-02-02T21:35:04+09:00 Science/天文学/宇宙開発/Xユーザーの迷譚亭小南・間諜x家族さん- 「凖天頂は、最初の成り立ちが「高仰角で遮蔽物の影響が少ない通信衛星」だったので、できるだけハンドオーバーを少なくしたいと言う要求から傾斜同期軌道を選択したと理解している。
 URL=https://x.com/thor_delta_1/status/1886030573006999918
@@ -160288,6 +160420,9 @@ URL=https://sorae.info/space/20220912-axiom-space.html
 =2025-08-05T06:49:19+09:00 Science/天文学/宇宙開発/アクセルスペース13日上場　中村CEO「宇宙・衛星データ身近に」 - 日本経済新聞
 URL=https://www.nikkei.com/article/DGXZQOUC306JW0Q5A730C2000000/
 
+=2026-11-30T13:07:04+09:00 Science/天文学/宇宙開発/アクセルスペース「GRUS-3A」も検証画像を公開　不具合未確認の3機すべてで画像受信を確認
+URL=https://sorae.info/biz/20261130-grus3a-image.html
+
 =2025-03-13T07:16:29+09:00 Science/天文学/宇宙開発/アジアでCO2排出の衛星測定拡大　環境省、新型機も活用 - 日本経済新聞
 URL=https://www.nikkei.com/article/DGXZQOUA0720X0X00C25A3000000/
 
@@ -161859,6 +161994,9 @@ URL=https://www.newsweekjapan.jp/stories/world/2023/12/post-103143.php
 
 =2024-12-26T19:30:00+09:00 Science/天文学/宇宙開発/バーチャルISSの日本実験棟3Dモデルが無償配布中、2週間限定。UE5.4対応 _ TECH+（テックプラス）
 URL=https://news.mynavi.jp/techplus/article/20241226-3095038/
+
+=2026-11-30T09:03:26+09:00 Science/天文学/宇宙開発/パキスタン人宇宙飛行士ら乗せた中国宇宙船帰還…中国独自の宇宙ステーションに５日間滞在 - 読売新聞
+URL=https://www.yomiuri.co.jp/science/20261130-GYT1T00270/
 
 =2024-07-05T15:52:22+09:00 Science/天文学/宇宙開発/パナソニックHD、超小型人工衛星で実証　宇宙産業への参入探る - 日刊工業新聞 電子版
 URL=https://www.nikkan.co.jp/articles/view/00717296
@@ -165196,6 +165334,9 @@ URL=https://note.com/celestial_worlds/n/nf58f95af8a79
 =2023-10-02T06:07:46+09:00 Science/天文学/宇宙開発/情報通信研究機構（NICT）と、超超小型衛星を用いた通信システムに関する共同研究契約を締結しました - インターステラテクノロジズ株式会社 - Interstellar Technologies Inc-
 URL=https://www.istellartech.com/news/press/8321
 
+=2026-11-30T16:22:02+09:00 Science/天文学/宇宙開発/情報ＢＯＸ：マスク氏率いるスペースＸの衛星100万基計画、宇宙ごみや夜空への影響は - ロイター
+URL=https://www.reuters.com/jp/world/environment/XS2UYCHZLNI4FLKWODRL2JRHAE-2026-11-30/
+
 =2024-04-15T05:22:17+09:00 Science/天文学/宇宙開発/惑星探査でピョンピョン跳躍。3本脚のおにぎり型ロボ ギズモード・ジャパン
 URL=https://www.gizmodo.jp/2024/04/spacehopper.html
 
@@ -166645,6 +166786,9 @@ URL=https://www.isas.jaxa.jp/topics/003445.html
 =2026-11-22T06:14:45+09:00 Science/天文学/宇宙開発/水星探査機、軌道投入成功　「みお」など日欧の２機―欧州宇宙機関：時事ドットコム
 URL=https://www.jiji.com/jc/article?k=2026112200286&g=soc
 
+=2026-11-28T09:41:11+09:00 Science/天文学/宇宙開発/水星探査機ベピコロンボ軌道投入成功、想定外の「スラスタ早期停止」と軌道のズレの影響 - Forbes JAPAN 公式サイト（フォーブス ジャパン）
+URL=https://forbesjapan.com/articles/detail/108955
+
 =2025-11-29T04:08:25+09:00 Science/天文学/宇宙開発/氷河期の痕跡が残る火星の大地　ESA探査機マーズ・エクスプレスが観測
 URL=https://sorae.info/astronomy/20251129-coloe-fossae.html
 
@@ -167037,6 +167181,9 @@ URL=https://twitter.com/mmx_jaxa_jp/status/1645751200435015680
 
 =2023-04-11T19:22:31+09:00 Science/天文学/宇宙開発/火星衛星探査計画に関する日本国政府とアメリカ合衆国政府との間の交換公文の署名｜外務省
 URL=https://www.mofa.go.jp/mofaj/press/release/press4_009664.html
+
+=2026-11-28T18:15:42+09:00 Science/天文学/宇宙開発/火星表面に落ちていた謎の「ひも」、NASA探査車が発見　22年 - CNN.co.jp
+URL=https://www.cnn.co.jp/fringe/35255546.html
 
 =2026-11-15T06:16:23+09:00 Science/天文学/宇宙開発/灼熱の「金星の大地」を撮影したベネラ計画　人類初の他惑星到達を果たした3号の打ち上げから61年
 URL=https://sorae.info/newslink/sapod-venera-3-venus-surface
@@ -169075,6 +169222,9 @@ URL=https://forbesjapan.com/articles/detail/106733
 =2026-10-19T21:00:00+09:00 Science/数学/AIが数学の難問を解く現状について数学者が「建設的に関わっていく方法が見いだせない」と語る - GIGAZINE
 URL=https://gigazine.net/news/20261019-front-lines-debate-ai-future-math/
 
+=2026-11-25T09:22:25+09:00 Science/数学/AIが解いてはいけない数学の難問──人類を待ち受ける「地獄の門」 - ニューズウィーク日本版 オフィシャルサイト
+URL=https://www.newsweekjapan.jp/articles/-/341240?display=b
+
 =2021-12-02T11:53:02+09:00 Science/数学/AIで数学の新たな定理発見　英DeepMindと数学者がNatureに共同論文 - ITmedia NEWS
 URL=https://www.itmedia.co.jp/news/articles/2112/02/news149.html
 
@@ -169705,6 +169855,9 @@ URL=https://twitter.com/designpatterngf/status/1278960944752685056
 =2022-05-10T07:41:33+09:00 Science/数学/Oguchi T／小口 高さんはTwitterを使っています 「2千年前頃に地中海地域で使われていた20面体のサイコロの画像。整形した石にギリシャ文字のアルファベットが彫られている。神託が柱に刻まれた公共の建物で投げ、出た文字に対応する内容を読んだ
 URL=https://twitter.com/ogugeo/status/1523795335671590914
 
+=2026-11-25T09:57:57+09:00 Science/数学/OpenAI、AIが書いた数学原稿で「行列積の限界は9-4乗」と主張　長年の難問に決着か ｜ビジネス+IT
+URL=https://www.sbbit.jp/article/cont1/188747
+
 =2026-08-03T08:00:00+09:00 Science/数学/OpenAI、次期モデルは「Astra」　数学の未解決問題を解決 - Impress Watch
 URL=https://www.watch.impress.co.jp/docs/news/2129860.html
 
@@ -170268,6 +170421,9 @@ URL=https://x.com/AlgebraFact/status/1884251393860436333
 
 =2025-12-29T17:27:20+09:00 Science/数学/XユーザーのAma →さん- 「約10年前、某難関中受で×0.57を教えてた側の者です。思考を放棄した訳ではなく、この問題自体が標準的な典型問題になったので、昨今は思考プロセスも教えつつ×0.57でパターン化し、他の応用問題に活用させ
 URL=https://x.com/ReMoCoDi_Ama/status/2005556226491592978
+
+=2026-11-30T04:49:39+09:00 Science/数学/XユーザーのAndrew Curranさん- 「Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were present
+URL=https://x.com/AndrewCurran_/status/2127127873802911864
 
 =2025-09-02T03:00:07+09:00 Science/数学/XユーザーのArchaeology & Artさん- 「Die (icosahedron). Culture- Roman. Date- 2nd-3rd century AD. Medium- rock crystal. A transparent 
 URL=https://x.com/archaeologyart/status/1962576214532530214
@@ -178176,6 +178332,9 @@ URL=https://x.com/Kyukimasa/status/1980896534733701368
 
 =2026-02-14T09:44:30+09:00 Science/気象学・環境/Xユーザーのゆきまさかずよしさん- 「「心理学者が教える雨の日でもポジティブでいられる方法」 https---t.co-VnBrFaf22H 英国西部は史上最長の雨天続きなのでこんな記事まで。
 URL=https://x.com/Kyukimasa/status/2022471982252687481
+
+=2026-11-30T19:00:11+09:00 Science/気象学・環境/Xユーザーのゆきまさかずよしさん- 「「木々の間に開けた場所がある」のはゲームやファンタジイの舞台みたいな雰囲気があるけど、それがヨーロッパの原風景だという話 https---t.co-yidUjcsmLF （「山野は基本的に鬱蒼とした
+URL=https://x.com/Kyukimasa/status/2127341917839208643
 
 =2025-09-02T12:22:14+09:00 Science/気象学・環境/Xユーザーのゆきまさかずよしさん- 「「東京エリアの33年間の熱環境変化」 気象解析と観測データを元に、地表気温と水蒸気圧を1時間ごと5kmメッシュで最構築。
 URL=https://x.com/Kyukimasa/status/1962717676570345744
@@ -194881,6 +195040,9 @@ URL=https://x.com/ABC/status/2113014090956148753
 =2026-04-26T22:30:00+09:00 Science/生物学/XユーザーのACERVOさん- 「Agricultor encontrou uma solução criativa para manter suas galinhas seguras durante a noite. https---
 URL=https://x.com/AcervoCharts/status/2048394162815586621
 
+=2026-11-30T06:18:56+09:00 Science/生物学/XユーザーのAdm さん- 「コスタリカで幻の鳥、ケツァールを激写！！ 69ドル+交通費往復2000円とめちゃくちゃ金かかったけど見れてほんとに良かった！！ 頭のフサフサ感とこの鮮やかな色がほんとに一生見てられる！！コスタリカ来てよかっ
+URL=https://x.com/kkkvvvya/status/2127150339929358554
+
 =2026-11-08T20:47:14+09:00 Science/生物学/XユーザーのAFP News Agencyさん- 「  Rail staff in central Tokyo have deployed an unusual team to trim an overgrown lot -- a pa
 URL=https://x.com/AFP/status/2119396322893570166
 
@@ -195051,6 +195213,9 @@ URL=https://x.com/baobabustroll/status/1791990835053240621
 
 =2026-03-17T14:48:55+09:00 Science/生物学/Xユーザーのbaoさん- 「某病理学会で「専門医の個体数は、こないだアホウドリに抜かれました。天然記念物以下です」って発表されてから15年、アホウドリはこんなにちゃんと増えたというのにおまいらときたら…」 - X
 URL=https://x.com/baobabustroll/status/2033782611374743981
+
+=2026-11-29T05:24:50+09:00 Science/生物学/XユーザーのBatteryMaster (C0mms 7-8)さん- 「The fact that crocodiles and alligators lack claws on their ring and pinkie finger
+URL=https://x.com/BatteryMastor/status/2126774336875114836
 
 =2025-07-30T18:33:22+09:00 Science/生物学/XユーザーのBear Safety Shiretokoさん- 「7月29日、知床国立公園内にてヒグマへの餌付けが疑われる事案が発生しました。
 URL=https://x.com/bear_shiretoko/status/1950489887939100730
@@ -200521,6 +200686,9 @@ URL=https://x.com/Kyukimasa/status/1951931862730821777
 =2024-11-26T21:54:10+09:00 Science/生物学/Xユーザーのゆきまさかずよしさん- 「テッポウウリ（Ecballium elaterium）が種を噴射するメカニズム https---t.co-C7ASSeALq2 発射前に果実が水分を溜め込んで内部圧力が高まり、茎も固くなってノズルを45度上向きに
 URL=https://x.com/Kyukimasa/status/1861393004898197683
 
+=2026-11-29T10:02:30+09:00 Science/生物学/Xユーザーのゆきまさかずよしさん- 「テッポウエビのorbital hood（眼と頭部を覆う透明な保護殻）を取り除くとハサミの衝撃波でダメージ受けるらしい」 - X
+URL=https://x.com/Kyukimasa/status/2126844215279919457
+
 =2026-05-03T10:46:27+09:00 Science/生物学/Xユーザーのゆきまさかずよしさん- 「テムノドントサウルス化石の話 https---t.co-y5S1kXH0Mh 全長15mくらいある巨大魚竜でジュラ紀の海の怪物（たぶん頂点捕食者クラス）だが、顎を大怪我した痕跡がある。
 URL=https://x.com/Kyukimasa/status/2050753824428855518
 
@@ -203422,6 +203590,9 @@ URL=https://x.com/yukohigaki/status/1943867919395697104
 =2024-12-08T20:48:49+09:00 Science/生物学/Xユーザーのヒゲさん(ひげさん)さん- 「こう。 https---t.co-Z4JVutOH3Z」 - X
 URL=https://x.com/higedouraku/status/1865725213662707941
 
+=2026-11-30T15:13:46+09:00 Science/生物学/Xユーザーのヒツジさん- 「なんか変な音するなと思ったら横でカラスが鳴いててんけど、どういう時にこの鳴き方するんやろ？初めてこんな鳴き方聞いた- https---t.co-9GbWtWNkUK」 - X
+URL=https://x.com/TosheepTo/status/2127284936562663695
+
 =2024-10-21T18:03:21+09:00 Science/生物学/Xユーザーのヒャダイン こと 前山田健一さん- 「私が「心の豊かさ」を感じるのは 「猫に乗っかられる時」ですが 皆さんはどうですか？ 是非リプで皆さんの「心の豊かさ」教えてください！ 後日、私が厳選してツイートします！ 投稿の際にはエピソードに加えて
 URL=https://x.com/HyadainMaeyamad/status/1848288956905144601
 
@@ -204015,6 +204186,9 @@ URL=https://x.com/kame___suke/status/1858759288245907788
 
 =2026-06-02T07:06:49+09:00 Science/生物学/Xユーザーの二川英一 - HIDE Futakawaさん- 「ブトの若夫婦。 ナワバリを確保しているようだったので、子育てを期待していたのだが、今年は見送り。
 URL=https://x.com/HFutakawa/status/2061570186000662929
+
+=2026-11-29T19:19:22+09:00 Science/生物学/Xユーザーの二川英一 - HIDE Futakawaさん- 「構造色 ー structural colour https---t.co-rXnrxYjBLC」 - X
+URL=https://x.com/HFutakawa/status/2126984355629391961
 
 =2026-03-01T07:21:42+09:00 Science/生物学/Xユーザーの二川英一 - HIDE Futakawaさん- 「若いカラスが興ずる『てっぺん取りゲーム』。 「これは遊びだからケンカ禁止ね」「てっぺんに留まったものが勝ちね」なるルールを、参加プレーヤーが理解共有していると云うことで、かな
 URL=https://x.com/HFutakawa/status/2027871860147495130
@@ -205672,6 +205846,9 @@ URL=https://x.com/geiger_warning/status/1849603633731731856
 =2024-10-08T14:34:52+09:00 Science/生物学/Xユーザーの新宿御苑　自然情報さん- 「あれ？ボールの落とし物かな？ 近づいてみると・・・ソフトボールより少し大きいその正体は #キノコ 大きいものでは50㎝ほどにもなる #オニフスベ です。
 URL=https://x.com/SG_info_kyokai/status/1843525447063347255
 
+=2026-11-29T16:09:46+09:00 Science/生物学/Xユーザーの新村毅 Tsuyoshi Shimmuraさん- 「トノサマバッタの共喰いは、血リンパ中の共生微生物が合成するグアイアコールにより誘導され、しかもこの化合物は軽症(低濃度)だと自身の免疫誘導に、重症だと他個体による共喰いを誘
+URL=https://x.com/shimmura_t/status/2126936641059311871
+
 =2026-05-13T18:45:18+09:00 Science/生物学/Xユーザーの新田 剛 Takeshi Nittaさん- 「大学院生が実験したら、私が論文で示したcKOマウスの表現型が再現されなかった。
 URL=https://x.com/takenitta/status/2054498207535976791
 
@@ -206367,6 +206544,9 @@ URL=https://x.com/kusikurage/status/1956574100698398776
 
 =2026-11-08T01:13:47+09:00 Science/生物学/Xユーザーの櫛谷くしゃ-kusha kushiyaさん- 「水と暮らし始めて数日が経ちました。」 - X
 URL=https://x.com/n74148970/status/2119101015014429088
+
+=2026-11-30T09:46:18+09:00 Science/生物学/Xユーザーの欲が深いレイは無事。家も無事。電気消費防止のためたまに鍵アカさん- 「今まで散々ビーガン人や動物虐待についてを問うてた人達に対して「コミケ前でアピールしないでスペース取ったらみんな話聞いてやるのにｗ」ってオタク言ってたのに、
+URL=https://x.com/0830lay/status/2127202528307880291
 
 =2026-05-16T08:25:31+09:00 Science/生物学/Xユーザーの正五位上大宰少弐さん- 「この動画梃子の原理を利用した強力な洋銜を用いているから何とか抑えられているが、ただ引っ張るだけの和銜だと全然効かず、私急回頭の遠心力で吹き飛ばされ恥かいたことがある。
 URL=https://x.com/tono_mikado/status/2055429399181455576
@@ -207114,6 +207294,9 @@ URL=https://x.com/kobe_para/status/2033835352834904436
 
 =2026-07-05T12:12:33+09:00 Science/生物学/Xユーザーの神瀬よわさん- 「さっき心音ASMRについたコメントなんですけど、なんかお勉強のお役に立てたみたいでよかったです......？ https---t.co-zeNPYNO5DW」 - X
 URL=https://x.com/kamise_yowa/status/2073605929443225883
+
+=2026-11-29T20:47:53+09:00 Science/生物学/Xユーザーの祠画吊弥代さん- 「はー。。 これ、動物行動学的に見ても面白いな。。。。 牛さんは頭から猪突猛進するしか、 身体の構造的に走れないのか。。
+URL=https://x.com/shigatsu2501/status/2127006632039375357
 
 =2026-01-06T17:30:08+09:00 Science/生物学/Xユーザーの祥文字不動堂(仮)さん- 「明日は七草の日です。最近は『新しい七草』といって、 ◯セリのかわりに、三つ葉 ◯ナズナのかわりに、高菜 ◯ゴギョウのかわりに、春菊 ◯ハコベラのかわりに、法蓮草 ◯ホトケノザのかわりに、葉ごぼう 
 URL=https://x.com/syoumonzi/status/2008456034860626385
@@ -209043,6 +209226,9 @@ URL=https://www.newsweekjapan.jp/stories/world/2024/06/post-104714.php
 
 =2025-11-26T14:34:03+09:00 Science/生物学/「クマが店前を通っただけで売り上げは3分の1に」クマ被害で見落とされがちな「莫大な経済損失」 - FRIDAYデジタル
 URL=https://friday.kodansha.co.jp/article/447929
+
+=2026-11-28T09:07:54+09:00 Science/生物学/「クマに食べ物を持ってきた」女性7人がレンタカーで山に乗り付け　遭遇した男性あ然「お前ら山舐めてんな」 - ENCOUNT
+URL=https://encount.press/archives/1105827/
 
 =2025-11-06T06:40:00+09:00 Science/生物学/「クマ出没→郵便を止めます」宣言--「社員の安全を最優先」と日本郵便 - CNET Japan
 URL=https://japan.cnet.com/article/35240111/
@@ -220036,6 +220222,9 @@ URL=https://www.chugoku-np.co.jp/articles/-/639709
 =2025-07-28T07:50:01+09:00 Science/生物学/公衆トイレに駆け込んだら……　「えっマジ！？」中に潜んでいた“危険生物”の姿に「怖い」「気をつけます」 - その他生き物 ねとらぼ
 URL=https://nlab.itmedia.co.jp/cont/articles/3482517/
 
+=2026-11-30T13:07:53+09:00 Science/生物学/共に生きる 多様な社会：やまぬ盲導犬の受け入れ拒否　「ペットと同じ」誤解を解く方法は - 毎日新聞
+URL=https://mainichi.jp/articles/20261127/k00/00m/040/213000c
+
 =2023-03-07T09:52:30+09:00 Science/生物学/共同発表：キウイフルーツのゲノム解読が「性染色体進化の定説」を覆す
 URL=https://www.jst.go.jp/pr/announce/20230307/index.html
 
@@ -221109,6 +221298,9 @@ URL=https://twitter.com/cart2017/status/1533530565034381313
 
 =2026-06-25T08:32:07+09:00 Science/生物学/壇順司講師が高齢ヤギおよびヒツジの関節変形に対しカスタムメイド装具療法の有効性を見出しました - 帝京大学
 URL=https://www.teikyo-u.ac.jp/topics/2026/0625-2
+
+=2026-12-01T06:09:05+09:00 Science/生物学/変な見た目の人気者並ぶ「研究所」、年末に閉鎖へ　鳥羽水族館の名物 [三重県]：朝日新聞
+URL=https://www.asahi.com/articles/ASVCZ062DVCZONFB005M.html
 
 =2021-09-15T09:33:45+09:00 Science/生物学/変態途中はウシガエルだった　尻尾、５日後にはなくなる 岐阜新聞Web
 URL=https://www.gifu-np.co.jp/news/20210915/20210915-105797.html
@@ -227878,6 +228070,9 @@ URL=https://twitter.com/YMGCtatsuya/status/1119226489658986496
 =2022-06-11T13:25:05+09:00 Science/生物学/違う種類の生物がよく似た姿形に変化する「収斂進化」は頻繁に起きていることが判明 カラパイア
 URL=https://karapaia.com/archives/52313447.html
 
+=2026-11-27T07:05:13+09:00 Science/生物学/違法放流防止の徹底｜山梨県漁業協同組合連合会｜山梨県｜釣り
+URL=https://www.yamanashi-gyoren.com/archives/4048#gsc.tab=0
+
 =2022-05-17T12:32:54+09:00 Science/生物学/遠くから見ると…マナヅル？アオサギ？　そっくり野鳥 見分け方教えます　ムクドリとツグミなど25組50種　鹿児島・出水で企画展 ｜ 南日本新聞
 URL=https://nordot.app/898899481317130240?c=392910291136873569
 
@@ -231700,6 +231895,12 @@ URL=https://x.com/CasseCool/status/1937619515451539880
 =2024-04-04T08:37:53+09:00 SIG/暦/トピック/XユーザーのSpicaさん- 「開成に受かる子は4月生まれが3月生まれの1.5倍多い https---t.co-Tq9H8ZsydQ 4月生まれと3月生まれでは、中学受験時で偏差値にして3、高校受験時でも2程度の差がある（残る）。
 URL=https://twitter.com/CasseCool/status/1775669078025482499
 
+=2026-11-27T19:32:00+09:00 SIG/暦/トピック/XユーザーのT.C. Schmidtさん- 「 Christmas Discovery!  I’ve just published new research identifying the earliest known referenc
+URL=https://x.com/ProfTCSchmidt/status/2126262758639321400
+
+=2026-11-29T18:59:45+09:00 SIG/暦/トピック/Xユーザーのwordcageさん- 「現代作家のコーナーは、あらかじめ五本線を写したフィルムで月を撮影し、楽譜に見立てた野村仁の作品や、星砂で天の川を描いた髙田安規子・政子の作品など、好きなものが多かった。
+URL=https://x.com/wordcage/status/2126979417977303526
+
 =2025-12-23T15:56:57+09:00 SIG/暦/トピック/Xユーザーのyhkondoさん- 「流れて来たポストに「来年は60年ぶりの丙午だ」と。いわゆる、非限定的な連体修飾なら誤りではないが、少し、面白い。
 URL=https://x.com/yhkondo/status/2003359155319636434
 
@@ -234343,6 +234544,9 @@ URL=https://x.com/CasseCool/status/2111110816330379379
 =2025-12-21T08:12:00+09:00 SIG/暦/外国/XユーザーのSpicaさん- 「週の始まりが 日曜の国 月曜の国 聖書では、神が6日間で世界を創造し、7日目に休んだとされ、日曜日はイエスの復活の日（主の日）として週の最初とするのがキリスト教の伝統 1976-88年に、欧州各国が実用性
 URL=https://x.com/CasseCool/status/2002517368216727743
 
+=2026-11-27T19:32:00+09:00 SIG/暦/外国/XユーザーのT.C. Schmidtさん- 「 Christmas Discovery!  I’ve just published new research identifying the earliest known referenc
+URL=https://x.com/ProfTCSchmidt/status/2126262758639321400
+
 =2025-06-21T10:43:45+09:00 SIG/暦/外国/Xユーザーのtenpurasobaさん- 「イギリス、チェスターの夏至祭の様子 　イギリス最古の祭りの一つで市のギルドによって15世紀に開始(途中すられるも再開) 　チェスターの巨人一家やさまざまな紛争で練り歩くようです！行ってみたいですね！」 - 
 URL=https://x.com/tenpurasoba4/status/1936238579233308851
 
@@ -236193,6 +236397,9 @@ URL=https://ja.wikisource.org/wiki/%E5%A4%AA%E9%99%B0%E6%9A%A6%E3%83%B2%E5%BB%83
 
 =2025-11-09T16:05:23+09:00 SIG/暦/日本/太陽暦採用の日と明治の改暦 [text.Baldanders.info]
 URL=https://text.baldanders.info/remark/2025/11/adoption-of-the-solar-calendar/
+
+=2026-11-30T08:52:51+09:00 SIG/暦/日本/実装ごとに、同じ日付が例外・慶応・明治・西暦の4通り。和暦変換の境界値テスト表【保存版】 #.NET - Qiita
+URL=https://qiita.com/kaga-yasumitsu/items/914db7b9a8b3798f900c
 
 =2023-03-31T11:16:29+09:00 SIG/暦/日本/幕府天文方の研究 _ 佐藤賢一, 梅田千尋, 平岡隆二 _本 _ 通販 _ Amazon
 URL=https://www.amazon.co.jp/dp/478422114X
