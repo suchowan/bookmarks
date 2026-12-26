@@ -5890,6 +5890,9 @@ URL=https://twitter.com/kajikent/status/1702630144022807034
 =2023-12-15T13:54:58+09:00 Computer/トピック/VR・AR・MR/XユーザーのKAJI - 梶谷健人さん- 「バーチャル試着のための「OutfitAnyone」と、静止画に動きをつけられる「AnimateAnyone」を組み合わせたデモ。
 URL=https://twitter.com/kajikent/status/1735523821955019149
 
+=2026-12-25T17:31:39+09:00 Computer/トピック/VR・AR・MR/XユーザーのKei Tachibanaさん- 「ナニコレ！面白い！グラナダにあるアルハンブラ宮殿を、鷲になって空から見てみたり、ネコになって歩き回ってみたり…！ https---t.co-l2KgJiSXYn https---t.co-
+URL=https://x.com/Rikka1535135/status/2136379332771889417
+
 =2026-01-28T09:04:39+09:00 Computer/トピック/VR・AR・MR/Xユーザーのkoguさん- 「物理とカメラの再現である3DCGと、人間の「見る」原理の再現である生成AIによるCGとを比べ、なぜ3DCGが今のような主流の表現技術から消えていくと私が考えているか、その理由を象徴してる作例。
 URL=https://x.com/koguGameDev/status/2016301359663133147
 
@@ -21544,6 +21547,9 @@ URL=https://togetter.com/li/2230783
 =2026-08-07T06:42:55+09:00 Computer/トピック/セキュリティ/40万件のAI承認を分析したら、見逃し率が3倍違った - 危ないものほど、ちゃんと止められている #Security - Qiita
 URL=https://qiita.com/jqit_suwa/items/ac7d1201bd14e9a4e1ac
 
+=2026-12-25T16:29:00+09:00 Computer/トピック/セキュリティ/40年以上前の端末を最新Debianにつないだらsystemdが勝手に情報を送信していた話 ―Debian開発者が遭遇した“新旧技術の接触事故” - gihyo.jp
+URL=https://gihyo.jp/article/2026/12/daily-linux-261225
+
 =2026-02-02T22:00:00+09:00 Computer/トピック/セキュリティ/40年前の「コピー防止ドングル」を突破した記録が興味深い、コンパイルそのものにドングルが必須だが4バイトのパッチのみで解除可能 - GIGAZINE
 URL=https://gigazine.net/news/20260202-copy-protection-dongle/
 
@@ -27501,6 +27507,9 @@ URL=https://www.yomiuri.co.jp/national/20261224-GYT1T00084/
 
 =2026-10-16T04:47:47+09:00 Computer/トピック/セキュリティ/eKYC/郵送開示・郵送本人申告に時間を要している状況について(続報) - ニュース - 指定信用情報機関のCIC
 URL=https://www.cic.co.jp/news/info/2026/10/5944a631ca55ebe9e6e61e14cac2909e31f929a9.html
+
+=2026-12-26T05:34:17+09:00 Computer/トピック/セキュリティ/eKYC/高木浩光＠自宅の日記 - 運転免許証流用問題、神奈川県警の調査結果報告書にポン出しAI論評＋若干のツッコミ（次の展開への材料）
+URL=https://takagi-hiromitsu.jp/diary/20261226.html
 
 =2021-10-05T06:30:24+09:00 Computer/トピック/セキュリティ/eKYCかマイナンバーカードか、デジタル庁に課されたオンライン本人確認の「宿題」 日経クロステック（xTECH）
 URL=https://xtech.nikkei.com/atcl/nxt/column/18/01803/100300001/
@@ -55906,6 +55915,9 @@ URL=https://www.onamae.com/news/domain/20231211_3/
 =2026-10-21T15:57:30+09:00 Computer/トピック/セキュリティ/お名前.com/AIが会社全体へ侵入を試みる「不正アクセス抜き打ちテスト byGMO」　一律98万円 - Impress Watch
 URL=https://www.watch.impress.co.jp/docs/news/2150021.html
 
+=2026-12-24T21:04:19+09:00 Computer/トピック/セキュリティ/お名前.com/GMO、不正アクセス受けた「お名前.com デスクトップクラウド」を終了、希望者には代替サービス提供 - INTERNET Watch
+URL=https://internet.watch.impress.co.jp/docs/news/2167862.html
+
 =2026-11-04T14:53:48+09:00 Computer/トピック/セキュリティ/お名前.com/GMOの事案は序章にすぎない――インフラのインフラを誰が守るのか｜増島雅和
 URL=https://note.com/masamasujima1976/n/n9e915d359dc3
 
@@ -61593,6 +61605,9 @@ URL=https://jp.techcrunch.com/2021/12/08/2021-12-07-google-disrupts-russian-botn
 
 =2025-06-20T08:03:52+09:00 Computer/トピック/セキュリティ/グーグルが20億ユーザーに警告―今すぐGmailをパスワードからパスキーに変更を - Forbes JAPAN 公式サイト（フォーブス ジャパン）
 URL=https://forbesjapan.com/articles/detail/79909
+
+=2026-12-26T07:45:00+09:00 Computer/トピック/セキュリティ/グーグルがanacronにバックドア発見、約1年潜みUbuntu 26.10に影響、LTSは対象外 ｜ビジネス+IT
+URL=https://www.sbbit.jp/article/cont1/189715
 
 =2024-08-23T05:55:55+09:00 Computer/トピック/セキュリティ/グーグルがPC版Chrome利用者に警告「攻撃進行中、今すぐ更新を」 - Forbes JAPAN 公式サイト（フォーブス ジャパン）
 URL=https://forbesjapan.com/articles/detail/73263
@@ -67441,6 +67456,9 @@ URL=https://wirelesswire.jp/2025/04/88406/
 =2021-09-08T07:00:00+09:00 Computer/トピック/セキュリティ/ベネッセが進めている動的な権限管理への取り組み - ZDNet Japan
 URL=https://japan.zdnet.com/article/35176148/
 
+=2026-12-25T18:20:56+09:00 Computer/トピック/セキュリティ/ベネッセ会員サイトに不正アクセス 個人・学校向け全デジタルサービス停止 - 株式会社アクト
+URL=https://act1.co.jp/2026-12-25-08/
+
 =2020-03-04T12:13:32+09:00 Computer/トピック/セキュリティ/ベライゾンと三井物産子会社、企業向けセキュリティサービスで協業 - ZDNet Japan
 URL=https://japan.zdnet.com/article/35150259/
 
@@ -68610,6 +68628,9 @@ URL=https://twitter.com/kottur_lover22/status/1789202177048875118
 
 =2023-06-29T19:43:22+09:00 Computer/トピック/セキュリティ/マイナンバー/XユーザーのKumikoさん- 「運転免許の身分証明機能廃止の件、「保険証も運転免許もパスポートもだめで、マイナカードなくして再発行してもらう時にどうやって身分証明するんだよw」と、みんな突っ込んでいるけど 私は、なんか、政府がわざと「身元を証明でき
 URL=https://x.com/Kumiko_meru/status/1674367951896735745
+
+=2026-12-25T16:49:16+09:00 Computer/トピック/セキュリティ/マイナンバー/XユーザーのLhasaさん- 「熊本市長「マイナンバーカードから、マイナンバーにひも付けられた自分の個人情報が流出する恐れはないですか？」 河野太郎「ありません。
+URL=https://x.com/ex_Lhasa/status/2136368665973158316
 
 =2026-12-25T14:00:21+09:00 Computer/トピック/セキュリティ/マイナンバー/XユーザーのM16A HAYABUSAさん- 「河野太郎が過去に…「マイナンバーカードを取得することで個人情報が流出するリスクが高まることはない」と言っていたことを、私は決して忘れていないからな。
 URL=https://x.com/M16A_hayabusa/status/2136326155028590677
@@ -154294,6 +154315,9 @@ URL=https://forest.watch.impress.co.jp/docs/news/2008953.html
 =2022-11-14T06:30:00+09:00 Computer/トピック/ツール/ソフトウェアシステム/ローコード/成長を続けるローコード／ノーコード市場、IT部門の役割も変化へ - ZDNet Japan
 URL=https://japan.zdnet.com/article/35195623/
 
+=2026-12-23T09:18:31+09:00 Computer/トピック/ツール/ソフトウェアシステム/ローコード/技術者倫理のないバイブコーダー増えすぎじゃないですか？？ #ポエム - Qiita
+URL=https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9
+
 =2024-06-22T07:55:22+09:00 Computer/トピック/ツール/ソフトウェアシステム/ローコード/新機能ArtifactsによりAIとの共同開発感が増したClaude 3.5 Sonnetがリリース！ #生成AI - Qiita
 URL=https://qiita.com/hedgehog051/items/998ae14594df84b73873
 
@@ -154464,6 +154488,9 @@ URL=https://www.watch.impress.co.jp/docs/news/2125454.html
 
 =2026-04-09T09:00:00+09:00 Computer/トピック/ツール/ソフトウェアシステム/ローコード/自然言語で「XVL Studio」をカスタマイズ　生成AIによる自動プログラミング機能：メカ設計ニュース - MONOist
 URL=https://monoist.itmedia.co.jp/mn/articles/2604/09/news034.html
+
+=2026-12-25T09:18:09+09:00 Computer/トピック/ツール/ソフトウェアシステム/ローコード/設計の重要性、むしろ高まっていませんか？ #AI - Qiita
+URL=https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942
 
 =2026-08-13T07:18:57+09:00 Computer/トピック/ツール/ソフトウェアシステム/ローコード/証明付きバイブコーディングで証明支援系を作った #LLM - Qiita
 URL=https://qiita.com/mrkbc/items/3545af61b8f2e256c750
@@ -176670,6 +176697,9 @@ URL=https://qiita.com/keleveni/items/ad2aae81f1dd45960bf0
 
 =2026-12-21T08:58:28+09:00 Computer/トピック/ツール/ソフトウェア言語/Lean/定理証明系を使ったソフトウェアの開発プロセスを考えてみる
 URL=https://zenn.dev/glassmonkey/articles/theorem-proving-development
+
+=2026-12-25T09:17:42+09:00 Computer/トピック/ツール/ソフトウェア言語/Lean/形式手法がもたらす夢について座談会をしてみた--設計の穴に、作る前に気づけたら #形式手法 - Qiita
+URL=https://qiita.com/kirin1218/items/8a1eeeaac34ada14bbff
 
 =2026-12-18T08:47:29+09:00 Computer/トピック/ツール/ソフトウェア言語/Lean/数学難問「ABC予想」「リーマン予想」をAIが証明　解決コスト低下で価値を増す人間の能力とは - JBpress Innovation Review powered by JBpress
 URL=https://jbpress.ismedia.jp/articles/-/98569
@@ -422380,6 +422410,9 @@ URL=https://forbesjapan.com/articles/detail/35949
 =2026-11-13T05:50:34+09:00 Computer/トピック/機械学習/機械学習応用/自動運転・自動操縦/自動車/自動運転、「事故1件」でもリコール 国交省が検討 - 自動運転ラボ
 URL=https://jidounten-lab.com/u_69990
 
+=2026-12-25T09:59:35+09:00 Computer/トピック/機械学習/機械学習応用/自動運転・自動操縦/自動車/自動運転、テスラ式でも「インドと大阪」はお手上げか - 自動運転ラボ
+URL=https://jidounten-lab.com/u_71622
+
 =2022-11-08T14:20:35+09:00 Computer/トピック/機械学習/機械学習応用/自動運転・自動操縦/自動車/自動運転、トヨタとホンダの「レベル別」現状比較 - 自動運転ラボ
 URL=https://jidounten-lab.com/u_38324
 
@@ -426699,6 +426732,9 @@ URL=https://twitter.com/dominickchen/status/1601792463785496576
 
 =2025-02-18T16:00:00+09:00 Computer/トピック/機械学習/機械学習応用/自然言語処理/データセット/dotData、AIによる特徴量設計の強化やLLM対応の拡充を行った「dotData Feature Factory 1.3」を発表_CodeZine（コードジン）
 URL=https://codezine.jp/article/detail/20999
+
+=2026-12-25T09:46:30+09:00 Computer/トピック/機械学習/機械学習応用/自然言語処理/データセット/DRM解除なしでKindle原書をリアルタイム翻訳。Macアプリ「SkyOne」とローカルLLMで作る読書環境（CloseBox） - テクノエッジ TechnoEdge
+URL=https://www.techno-edge.net/article/2026/12/25/6165.html
 
 =2026-04-11T15:52:45+09:00 Computer/トピック/機械学習/機械学習応用/自然言語処理/データセット/DuckDBを試してみたら、Pandasとの相性が良くて便利だったので使い方をまとめてみた #Python - Qiita
 URL=https://qiita.com/atsushi11o7/items/d9daab9a05552fdc0579
@@ -432453,6 +432489,9 @@ URL=https://x.com/manetoke/status/2071222248195657892
 
 =2026-10-18T20:53:08+09:00 Computer/トピック/機械学習/機械学習応用/自然言語処理/データセット/Xユーザーの秋ノ原窓也@第六拠点さん- 「単純にデマすぎる 論理の飛躍が甚だしい 中国製AIが危険なのではなく、 多くのAI開発企業のスタンスとして「重みを公開すること」が一般的である ↓ その重みを「無検閲化」し、あらゆる内容を出力で
 URL=https://x.com/soyaakinohara6/status/2111787660767641866
+
+=2026-12-24T08:00:55+09:00 Computer/トピック/機械学習/機械学習応用/自然言語処理/データセット/Xユーザーの純粋理性肥満@AI哲学さん- 「これマジで面白すぎる話だわ AIと人間は思っているより近い存在なんじゃね？？？ AIの中に、人間の脳の「ドーパミン」に似た働きをするニューロンが勝手に出来上がっていたらしい 予想より上手くいく
+URL=https://x.com/IP1AWbr9IZxwMNX/status/2135873312903561679
 
 =2026-09-27T10:08:23+09:00 Computer/トピック/機械学習/機械学習応用/自然言語処理/データセット/Xユーザーの細田耕さん- 「拝啓，文科省の偉い人 みなさんは，みなさんの大好きなLLMが何をやっているのかわかっていますか？基本は「文章の中の一部を欠損させ，確率的にそこに何が来るかを学習する」ことです．これは「コーパス」，つまり単語の
 URL=https://x.com/KohHosoda/status/2104015261640888730
@@ -447693,6 +447732,9 @@ URL=https://qiita.com/adelie_pf/items/c6991d8e8a795f5333f8
 
 =2017-05-23T07:37:03+09:00 Computer/トピック/機械学習/機械学習応用/自然言語処理/翻訳/Dev Basics／Keyword：Microsoft Translator Text API - ＠IT
 URL=http://www.atmarkit.co.jp/ait/articles/1705/23/news031.html
+
+=2026-12-25T09:46:30+09:00 Computer/トピック/機械学習/機械学習応用/自然言語処理/翻訳/DRM解除なしでKindle原書をリアルタイム翻訳。Macアプリ「SkyOne」とローカルLLMで作る読書環境（CloseBox） - テクノエッジ TechnoEdge
+URL=https://www.techno-edge.net/article/2026/12/25/6165.html
 
 =2024-05-22T07:00:00+09:00 Computer/トピック/機械学習/機械学習応用/自然言語処理/翻訳/Edgeが神ブラウザになる可能性がでてきた #MicrosoftBuild - ギズモード・ジャパン
 URL=https://www.gizmodo.jp/2024/05/microsoft-edge-realtime-dubbing.html
@@ -479596,6 +479638,9 @@ URL=https://x.com/manetoke/status/2071222248195657892
 =2024-07-31T05:22:18+09:00 Computer/トピック/機械学習/機械学習理論/Xユーザーの稲見昌彦- INAMI Masahikoさん- 「梶本研M2の成田さんらによるKineSwayはくるぶしの前後に振動子をつけて交互に刺激するだけで、強力な前後の加速度感覚を提示できている。
 URL=https://x.com/drinami/status/1818381626923270619
 
+=2026-12-24T08:00:55+09:00 Computer/トピック/機械学習/機械学習理論/Xユーザーの純粋理性肥満@AI哲学さん- 「これマジで面白すぎる話だわ AIと人間は思っているより近い存在なんじゃね？？？ AIの中に、人間の脳の「ドーパミン」に似た働きをするニューロンが勝手に出来上がっていたらしい 予想より上手くいく
+URL=https://x.com/IP1AWbr9IZxwMNX/status/2135873312903561679
+
 =2024-10-09T23:10:27+09:00 Computer/トピック/機械学習/機械学習理論/Xユーザーの縞うさぎ／詫摩雅子さん- 「タンパク質の結晶を作って、立体構造を解析して、そのデータを公開して……という地道な研究の積み重ねがなければ、AIに学習させることもできなかった。
 URL=https://x.com/shima_usa96/status/1844017587853852824
 
@@ -479607,6 +479652,9 @@ URL=https://x.com/sakompe/status/2002264837502693473
 
 =2024-02-01T19:51:32+09:00 Computer/トピック/機械学習/機械学習理論/Xユーザーの避雷さん- 「GPU使って小さい知能を大量に動かすやつ、実務でなんの役にも立たないので最近は割と意識的に我慢してたんだけど、結局こういうの作ってる時が一番楽しいのでもう性癖として真剣に向き合った方がいい気がしてきた」 - X
 URL=https://twitter.com/lucknknock/status/1753008173383106692
+
+=2026-12-26T09:30:21+09:00 Computer/トピック/機械学習/機械学習理論/Xユーザーの野尻美保子(4)さん- 「研究者ならAIが意識がとか言い出す前にもう少し妥当な表現を考えるべきで 擬人的な表現工学的な記述を考えるべきで、　 AIが独自言語を発明した→エージェント間に独自の符号化規則が形成された AIが人間
+URL=https://x.com/Mihoko_Nojiri/status/2136620596217975176
 
 =2024-10-08T21:18:47+09:00 Computer/トピック/機械学習/機械学習理論/Xユーザーの野尻美保子(２)さん- 「ノーベル物理学賞は深層学習だったけど、あちらのプレスリリースでは、人類に与えるかもしれない悪影響の可能性についても触れていて、それなりの品格を感じた。
 URL=https://x.com/Mihoko_Nojiri/status/1843627098201891200
@@ -481773,6 +481821,9 @@ URL=https://tur.ing/turipo/1kBi2eCj
 
 =2017-04-28T10:57:44+09:00 Computer/トピック/機械学習/機械学習理論/強化学習の基本、行動価値関数について - HELLO CYBERNETICS
 URL=http://s0sem0y.hatenablog.com/entry/2017/04/28/011535
+
+=2026-12-25T09:17:42+09:00 Computer/トピック/機械学習/機械学習理論/形式手法がもたらす夢について座談会をしてみた--設計の穴に、作る前に気づけたら #形式手法 - Qiita
+URL=https://qiita.com/kirin1218/items/8a1eeeaac34ada14bbff
 
 =2025-11-17T11:44:53+09:00 Computer/トピック/機械学習/機械学習理論/心に思い浮かべた映像を言葉に変換する脳解読技術「マインド・キャプショニング」を実現～言葉を使わずに考えを伝える新たなコミュニケーション手段を開拓～ - ニュースリリース - NTT
 URL=https://group.ntt/jp/newsrelease/2025/11/17/251117a.html
